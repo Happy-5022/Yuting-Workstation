@@ -1,145 +1,145 @@
 {
-  "date": "2026-11-25",
+  "date": "2026-11-30",
   "source": "每日9点·BBC热点选题灵感",
   "articles": [
     {
       "id": "d1",
-      "en": "Can apps teach you a language?",
-      "zh": "手机App能教会你一门外语吗？",
-      "words": 158,
-      "dur": 95,
+      "en": "Is Gen Z getting less intelligent?",
+      "zh": "Z世代真的变笨了吗？",
+      "words": 162,
+      "dur": 98,
       "vocab": 6,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260910",
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261126",
       "body": [
         [
-          "Millions of people try to learn a new language with a phone app, studying on the bus or for a few minutes before bed.",
-          "数百万人在公交车上或睡前几分钟，用手机App学一门新语言。"
+          "Many people worry that young people today are less intelligent than earlier generations, but experts say the truth is more complicated than a simple decline.",
+          "很多人担心现在的年轻人比上一代笨，但专家说真相远比'变笨了'三个字复杂。"
         ],
         [
-          "Apps are cheap, fun and always available, but research suggests they work best as a helper, not as a full replacement for a teacher.",
-          "App便宜、有趣、随时能用，但研究表明它们最适合当帮手，而不是完全替代老师。"
+          "Much of the concern is about reading: with short videos and constant notifications, some young people find it harder to focus on a long, difficult text.",
+          "担心主要集中在阅读上：短视频和不停弹窗的通知，让一些年轻人难以专注读完一篇又长又难的文章。"
         ],
         [
-          "Speaking with real people still builds fluency faster, so the best plan is to combine an app with real conversation practice.",
-          "和真人对话仍然能更快练出流利度，所以最好的方案是App加真实对话练习两条腿走路。"
+          "Researchers argue that technology changes how we read rather than destroying intelligence, so building a habit of deep focus may be the real answer.",
+          "研究者认为科技改变的是我们阅读的方式，而不是毁掉了智力，所以真正答案也许是重新养成深度专注的习惯。"
         ]
       ],
       "tips": [
-        ["at your own pace", "按自己的节奏"],
-        ["a game changer", "改变局面的事物／大有帮助"],
-        ["stick with it", "坚持下去"]
+        ["a decline", "下降／衰退"],
+        ["deep focus", "深度专注"],
+        ["constant notifications", "不停弹出的通知"]
       ]
     },
     {
       "id": "d2",
-      "en": "Why does heartbreak hurt so much?",
-      "zh": "为什么心碎这么痛？",
-      "words": 165,
-      "dur": 100,
+      "en": "Why do we itch?",
+      "zh": "我们为什么会觉得痒？",
+      "words": 155,
+      "dur": 94,
       "vocab": 6,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261001",
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260924",
       "body": [
         [
-          "When a relationship ends, many people feel real pain in their body, not just sadness in their mind.",
-          "当一段感情结束时，很多人感受到的是身体上真实的疼，而不只是心里的难过。"
+          "Itching is that annoying feeling that makes us want to scratch, and it can be caused by dry skin, allergies or even stress.",
+          "痒就是那种让我们忍不住想挠的烦人感觉，可能由皮肤干燥、过敏，甚至压力引起。"
         ],
         [
-          "Scientists say heartbreak activates the same brain areas as physical pain, which is why breakups and loss hurt so much.",
-          "科学家说，心碎会激活和身体疼痛相同的脑区，这就是分手和失去那么痛的原因。"
+          "Scientists believe itching and pain are closely linked, because both send warning signals to the brain, yet itching gently encourages us to scratch the spot.",
+          "科学家认为痒和痛紧密相关，因为两者都会向大脑发送警告信号，只是痒会温柔地促使我们去挠那个地方。"
         ],
         [
-          "Time, support from friends and building new routines can help the brain slowly recover from a broken heart.",
-          "时间、朋友的支持和建立新的生活习惯，能帮助大脑慢慢从心碎中恢复过来。"
+          "Scratching brings quick relief, but scratching too hard can damage the skin and make the itch worse, so experts often suggest cooling or moisturising instead.",
+          "挠一下能很快缓解，但挠太用力会伤到皮肤、让痒更严重，所以专家常建议改用降温或保湿。"
         ]
       ],
       "tips": [
-        ["heartbreak", "心碎／失恋之痛"],
-        ["go through a rough patch", "经历一段艰难时期"],
-        ["move on", "走出来／向前看"]
+        ["scratch an itch", "挠痒"],
+        ["bring relief", "带来缓解"],
+        ["moisturise", "保湿／涂润肤霜"]
       ]
     },
     {
       "id": "d3",
-      "en": "Is rejection good for us?",
-      "zh": "被拒绝，其实对我们有好处？",
-      "words": 170,
-      "dur": 105,
-      "vocab": 7,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260917",
+      "en": "You had me at...",
+      "zh": "'You had me at...'：一开口就说服了我",
+      "words": 148,
+      "dur": 90,
+      "vocab": 6,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-261109",
       "body": [
         [
-          "Asking a stranger for a small favour feels scary, but researchers found that rejection hurts far less than we expect.",
-          "向陌生人寻求小帮助听起来很可怕，但研究者发现，被拒绝带来的痛远比我们想象的轻。"
+          "\"You had me at...\" is a friendly expression we use when one small detail is already enough to convince or excite us.",
+          "'You had me at...'是一句友好的表达，当一个小细节就已经足以说服我们、让我们兴奋时用。"
         ],
         [
-          "In one experiment, people asked strangers for favours all day, and most of the requests were accepted, not refused.",
-          "在一个实验里，参与者整天向陌生人求助，结果大多数请求都被答应了，而不是被拒绝。"
+          "It comes from the idea that someone won you over right at the first mention, before they had finished their whole explanation.",
+          "它来自这样一个画面：对方刚提到某一点，还没说完整套说辞，你就已经被打动了。"
         ],
         [
-          "The lesson for work and life is clear: fear of rejection stops us more often than rejection itself, so it is worth asking.",
-          "对工作和生活的启发很明确：对被拒绝的恐惧，比拒绝本身更常拦住我们，所以开口值得一试。"
+          "In daily life you might say 'You had me at free coffee' when a plan sounds good from the very first word.",
+          "日常生活里，当一个计划从第一个词听起来就很棒，你可以说'You had me at free coffee'（你一提到免费咖啡就说服我了）。"
         ]
       ],
       "tips": [
-        ["ask for a favour", "请求帮忙"],
-        ["worst-case scenario", "最坏的情况"],
-        ["put yourself out there", "大胆去尝试／把自己推向机会"]
+        ["win someone over", "说服某人／赢得好感"],
+        ["be convinced", "被说服／相信了"],
+        ["from the very first word", "从第一句话起"]
       ]
     },
     {
       "id": "d4",
-      "en": "Is aircon the answer to a heating world?",
-      "zh": "空调是变热世界的答案吗？",
-      "words": 155,
-      "dur": 95,
+      "en": "In for a treat",
+      "zh": "In for a treat：有好东西等着你",
+      "words": 150,
+      "dur": 91,
       "vocab": 6,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261029",
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/authentic-real-english_2026/ep-261117",
       "body": [
         [
-          "As the world gets hotter, more and more people are installing air conditioning in their homes.",
-          "随着世界越来越热，越来越多人在家里安装空调。"
+          "\"In for a treat\" means something enjoyable or surprising is about to happen to you, and it is often said with a smile.",
+          "'In for a treat'意思是有好事或惊喜等着你，说的时候常带着笑意。"
         ],
         [
-          "Aircon keeps rooms cool, but it uses a lot of electricity and can make climate change worse in the long run.",
-          "空调能让房间凉快，但它耗电量大，长远来看还会加剧气候变化。"
+          "People use it before a nice meal, a film or a trip, to build a little pleasant excitement about what is coming next.",
+          "人们会在一顿美餐、一部电影或一趟旅行之前用它，为接下来的事制造一点愉快的小期待。"
         ],
         [
-          "Some cities are trying greener answers, such as planting more trees, cool roofs and smarter building design.",
-          "一些城市正在尝试更环保的办法，比如多种树、屋顶降温材料以及更聪明的建筑设计。"
+          "It can also carry a touch of humour, because sometimes what is coming is actually a challenge that turns out to be fun.",
+          "它也带点幽默感，因为有时候迎来的其实是个挑战，结果反而挺好玩。"
         ]
       ],
       "tips": [
-        ["a double-edged sword", "双刃剑"],
-        ["carbon footprint", "碳足迹"],
-        ["in the long run", "长远来看"]
+        ["in for a treat", "有好戏／好事等着"],
+        ["look forward to", "期待"],
+        ["a touch of humour", "一点幽默感"]
       ]
     },
     {
       "id": "d5",
-      "en": "Are people drinking less alcohol?",
-      "zh": "喝酒的人变少了吗？",
-      "words": 150,
-      "dur": 90,
-      "vocab": 6,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261008",
+      "en": "Four meanings of 'track'",
+      "zh": "一词多义：track 的四个意思",
+      "words": 158,
+      "dur": 95,
+      "vocab": 7,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/english-in-a-minute_2026/ep-261127",
       "body": [
         [
-          "Young people in many countries are drinking less alcohol than their parents did at the same age.",
-          "很多国家的年轻人，喝酒比他们父母在同一年龄段时喝得少。"
+          "The word 'track' has several useful meanings, and learning them together is a quick way to grow your vocabulary.",
+          "'track'这个词有好几个实用意思，一起学是快速扩充词汇量的好办法。"
         ],
         [
-          "Health campaigns, higher prices and the rise of alcohol-free drinks are quietly changing drinking habits.",
-          "健康宣传、更高的价格，以及无酒精饮料的兴起，正在悄悄改变人们的饮酒习惯。"
+          "As a noun, a track can be a path through the woods, a railway line, or one single song on an album.",
+          "作名词时，track可以指林间小路、铁轨，或者专辑里的一首歌。"
         ],
         [
-          "Bars and supermarkets now sell more non-alcoholic beer and mocktails than ever before.",
-          "酒吧和超市现在卖出的无酒精啤酒和无酒精鸡尾酒，比以往任何时候都多。"
+          "As a verb, to track means to follow or record something, such as tracking your spending or tracking a parcel online.",
+          "作动词时，track指跟踪或记录某事，比如记录开销，或在网上追踪包裹。"
         ]
       ],
       "tips": [
-        ["sober curious", "对少酒／戒酒生活方式感兴趣"],
-        ["alcohol-free", "无酒精的"],
-        ["social norm", "社会惯例／普遍风气"]
+        ["keep track of", "记录／掌握…的情况"],
+        ["off track", "偏离轨道／跑题"],
+        ["on the right track", "走在正确的方向上"]
       ]
     }
   ]
