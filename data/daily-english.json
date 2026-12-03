@@ -1,145 +1,145 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "source": "每日9点·BBC热点选题灵感",
   "articles": [
     {
       "id": "d1",
-      "en": "Give someone a break",
-      "zh": "give someone a break：放过自己一下",
-      "words": 152,
-      "dur": 92,
-      "vocab": 6,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-261130",
+      "en": "Stress-free family meals: how to end dinner-time battles",
+      "zh": "餐桌不打仗：全家吃饭不再鸡飞狗跳",
+      "words": 285,
+      "dur": 360,
+      "vocab": 9,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260625",
       "body": [
         [
-          "We all have days when everything feels like too much, and the kindest thing we can do is give ourselves a break.",
-          "我们都有觉得一切都太累的日子，这时最温柔的做法，就是放过自己一下。"
+          "Family mealtimes can feel like a battle, especially with picky eaters at the table. A BBC Learning English programme looks at how pressure at dinner can turn food into a fight.",
+          "全家吃饭时间常像打仗，特别是桌上有挑食的孩子。BBC一期节目聊到：饭桌上的压力会把吃饭变成\"战斗\"。"
         ],
         [
-          "The phrase has two common uses. If you say give me a break, you may be asking someone to stop judging you, or asking for a moment to rest.",
-          "这个说法有两种常见用法。说 give me a break，可能是请对方别再数落你，或是想歇一会儿。"
+          "Researchers suggest that forcing children to finish everything on their plate often backfires. Giving kids some choice, like letting them pick between two vegetables, works better than commands.",
+          "研究发现，逼孩子把盘子吃光往往适得其反；给孩子一点选择权，比如在两样蔬菜里自己挑一样，比下命令更管用。"
         ],
         [
-          "But when you tell a friend to give someone a break, you are asking them to be more understanding. At the busy end of the year, remembering to take a break is not laziness — it is good sense.",
-          "但当你劝朋友 give someone a break，是让他对别人多点体谅。在忙碌的年末，记得歇一歇不是偷懒，而是清醒。"
+          "The programme also points out that eating together without screens, and keeping the mood light, helps children build a healthier long-term relationship with food.",
+          "节目还提到：吃饭时放下手机、气氛轻松一点，能帮孩子和食物建立更健康的长期关系。"
         ]
       ],
       "tips": [
-        ["give someone a break", "放过某人／别太苛刻"],
-        ["stop judging", "停止评判／别再数落"],
-        ["take a break", "休息一下"]
+        ["picky eater", "挑食的人"],
+        ["backfire", "适得其反、弄巧成拙"],
+        ["long-term", "长期的"]
       ]
     },
     {
       "id": "d2",
-      "en": "Was Christmas better in the past?",
-      "zh": "过去的圣诞节更好吗？聊聊 nostalgia",
-      "words": 158,
-      "dur": 95,
-      "vocab": 6,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2025/ep-251225",
+      "en": "E-rickshaws driving away pollution",
+      "zh": "电动三轮车：小小的电动车正在拯救城市空气",
+      "words": 300,
+      "dur": 360,
+      "vocab": 9,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2024/ep-240606",
       "body": [
         [
-          "As the year ends, many people look back on old celebrations and feel they were warmer and more magical than today.",
-          "每到年末，很多人回看从前的节日，总觉得比现在更温暖、更有魔力。"
+          "In many Indian cities, small motorised rickshaws used to fill the streets with smoke. Now more than half of these two- and three-wheelers are electric.",
+          "在印度许多城市，烧油的小三轮曾经满街冒烟；如今这类两轮、三轮车一半以上都换成电动的了。"
         ],
         [
-          "This bittersweet feeling — happy and a little sad at the same time — is called nostalgia, and it is a surprisingly powerful emotion.",
-          "这种又甜又酸、既开心又有点难过的感觉，就叫 nostalgia（怀旧），它是一种出奇有力的情绪。"
+          "The BBC programme explains why the switch is so fast: electric rickshaws are cheap to run, easy to charge and perfect for short city trips.",
+          "节目解释了换电为什么这么快：电动三轮用车成本低、充电方便，特别适合城市里的短途接送。"
         ],
         [
-          "Psychologists say our memories are often not fully accurate: we keep the good parts and quietly forget the messy ones, so the past looks brighter than it really was.",
-          "心理学家说，我们的记忆往往并不完全准确：只留住美好的部分，悄悄忘掉乱糟糟的部分，于是过去看起来比真实更亮。"
+          "Cleaner wheels mean less smog, and children - who breathe closer to exhaust pipes - benefit the most. But charging with coal power remains a challenge.",
+          "车轮变干净，雾霾就变少，离汽车尾气最近的孩子受益最大；不过充电仍依赖煤电，还是个难题。"
         ]
       ],
       "tips": [
-        ["nostalgia", "怀旧／念旧"],
-        ["bittersweet", "苦乐参半的"],
-        ["look back on", "回顾／回想"]
+        ["smog", "雾霾（烟+雾的合成词）"],
+        ["exhaust fumes", "汽车尾气"],
+        ["affordability", "买得起、负担得起"]
       ]
     },
     {
       "id": "d3",
-      "en": "Do you need to declutter your home?",
-      "zh": "declutter：给家里断舍离",
-      "words": 150,
-      "dur": 91,
-      "vocab": 6,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+      "en": "English In A Minute: four meanings of 'crash'",
+      "zh": "一分钟英语：crash 不只是\"崩溃\"",
+      "words": 130,
+      "dur": 60,
+      "vocab": 8,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/english-in-a-minute",
       "body": [
         [
-          "Clutter is the pile of things that take up space without any order — old clothes, stacks of books, cables nobody uses.",
-          "杂物就是那些乱七八糟占着地方的东西——旧衣服、成堆的书、没人用的线。"
+          "'Crash' is not only about accidents. In one minute, BBC Learning English teaches four everyday uses of this small but busy word.",
+          "crash 可不只是\"出车祸\"。BBC一分钟英语用一分钟教你这个高频词的四种日常用法。"
         ],
         [
-          "To declutter is to clear that mess away and keep only what you truly need. The goal is not a perfect house, but a calmer space you can actually relax in.",
-          "declutter 就是把这些清走，只留下真正需要的东西。目标不是完美的房子，而是一个你真能放松的安静空间。"
+          "A computer can crash, a car can crash into a wall, a party can be crashed by uninvited guests, and you can crash on a friend's sofa when you are tired.",
+          "电脑会 crash（死机），车会 crash into（撞上），不速之客是 crash a party（闯派对），累了还能 crash on a friend's sofa（睡朋友沙发）。"
         ],
         [
-          "Start small, with one drawer or one shelf. Slow and steady clears more than rushing at everything at once, which often leaves you tired and ready to give up.",
-          "从小处开始，一个抽屉、一层架子就好。慢慢来比一口气猛干更有效，后者往往让你累到想放弃。"
+          "Next time your laptop crashes before a deadline, you will at least know the right word to complain in English.",
+          "下次赶稿前电脑死机，你至少能用英语准确地吐槽一句。"
         ]
       ],
       "tips": [
-        ["declutter", "清理杂物／断舍离"],
-        ["slowly but surely", "循序渐进／稳稳地"],
-        ["give up", "放弃"]
+        ["crash", "死机；撞车；崩溃"],
+        ["crash a party", "不请自来、蹭派对"],
+        ["crash on the sofa", "（累了随便）在沙发上睡一觉"]
       ]
     },
     {
       "id": "d4",
-      "en": "Hot take: a bold opinion",
-      "zh": "hot take：大胆又招争议的观点",
-      "words": 154,
-      "dur": 93,
-      "vocab": 6,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260914",
+      "en": "English In A Minute: four meanings of 'extra'",
+      "zh": "一分钟英语：extra 不只是\"额外的\"",
+      "words": 130,
+      "dur": 60,
+      "vocab": 7,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/s5english_in_a_minute",
       "body": [
         [
-          "A hot take is a strong, often controversial opinion that someone shares publicly, especially online.",
-          "hot take 就是某人公开抛出的大胆、常带争议的观点，尤其是在网上。"
+          "'Extra' usually means 'more than needed', but BBC Learning English shows four more ways to use it - including one that has nothing to do with extra things at all.",
+          "extra 通常表示\"多余的、额外的\"，但BBC一分钟英语教你另外几种用法——其中一种跟\"东西多不多\"完全没关系。"
         ],
         [
-          "It is meant to get attention and start discussion, even if not everyone agrees. Saying a famous film is overrated can be a hot take.",
-          "它意在吸引注意、引发讨论，哪怕并非人人都同意。说一部名气很大的电影其实过誉，就算一个 hot take。"
+          "You can work extra hours, order extra cheese, call someone 'extra' when they are being dramatic, and hear about extras - the actors with no lines in a film.",
+          "你可以 work extra hours（加班），点餐要 extra cheese（多加芝士），朋友太浮夸时说他 so extra，电影里没台词的小角色就叫 extras（群众演员）。"
         ],
         [
-          "Use it carefully: a good hot take has a real point behind it, while a lazy one only tries to shock. On social media, the line between the two is quite thin.",
-          "用时要当心：好的 hot take 背后有真观点，偷懒的那种只想博眼球。在社交媒体上，两者的界限其实很细。"
+          "A tiny word with big range - perfect for the last month of the year, when we all feel a bit extra busy.",
+          "一个小词，用法却很多——正好年底大家都格外忙（extra busy）的时候用得上。"
         ]
       ],
       "tips": [
-        ["hot take", "大胆惹争议的观点"],
-        ["controversial", "有争议的"],
-        ["overrated", "被过高评价的"]
+        ["work extra hours", "加班、超时工作"],
+        ["so extra", "太浮夸、戏太多（口语）"],
+        ["extra cheese", "多加一份芝士"]
       ]
     },
     {
       "id": "d5",
-      "en": "In the same breath",
-      "zh": "in the same breath：一口气同时说两件事",
-      "words": 149,
-      "dur": 90,
-      "vocab": 6,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-261026",
+      "en": "English In A Minute: four meanings of 'roll'",
+      "zh": "一分钟英语：roll 的出圈用法盘点",
+      "words": 130,
+      "dur": 60,
+      "vocab": 7,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/s5english_in_a_minute",
       "body": [
         [
-          "If someone says two surprising things in the same breath, they say them one right after the other, as if in a single breath.",
-          "如果某人 in the same breath 说了两件让人意外的事，意思是他一口气紧接着说完，像没换过气一样。"
+          "If your English is 'on a roll', you are doing really well - and that is just one of the four uses of 'roll' in this one-minute BBC video.",
+          "如果你的英语正 on a roll（状态爆棚、连战连捷），说明你最近学得特别顺——这只是BBC一分钟视频里 roll 四种用法中的一种。"
         ],
         [
-          "It often points out a contrast. A person might praise a plan and then, in the same breath, admit they will not follow it.",
-          "它常用来点出反差。有人可能刚夸完一个计划，紧接着又承认自己根本不会照做。"
+          "You can roll out a new plan, roll with the punches when life gets hard, roll your eyes at a bad joke, or roll over an old debt to next month.",
+          "你可以 roll out（推出新计划），日子难时 roll with the punches（见招拆招），听到烂笑话 roll your eyes（翻白眼），或者把旧债 roll over（延期到下个月）。"
         ],
         [
-          "You hear it a lot in jokes and commentary. Using it well means noticing when two ideas sit awkwardly side by side.",
-          "在玩笑和评论里常听到它。用得好，关键在于发现两个想法尴尬地并排出现的时候。"
+          "Learn them once and you will be on a roll every time someone mentions the word.",
+          "一次学会，以后谁提 roll 你都稳稳接住。"
         ]
       ],
       "tips": [
-        ["in the same breath", "紧接着／一口气同时"],
-        ["contrast", "反差／对比"],
-        ["side by side", "并排／同时存在"]
+        ["on a roll", "状态正佳、连连得手"],
+        ["roll with the punches", "见招拆招、扛得住"],
+        ["roll out", "正式推出、上线"]
       ]
     }
   ]
