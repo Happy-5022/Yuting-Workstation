@@ -1,145 +1,100 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "source": "每日9点·BBC热点选题灵感",
   "articles": [
     {
       "id": "d1",
-      "en": "Stress-free family meals: how to end dinner-time battles",
-      "zh": "餐桌不打仗：全家吃饭不再鸡飞狗跳",
-      "words": 285,
-      "dur": 360,
-      "vocab": 9,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260625",
+      "en": "Would you like a robot companion?",
+      "zh": "你想要一个机器人伙伴吗？",
+      "words": 105,
+      "dur": 62,
+      "vocab": 1200,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
       "body": [
-        [
-          "Family mealtimes can feel like a battle, especially with picky eaters at the table. A BBC Learning English programme looks at how pressure at dinner can turn food into a fight.",
-          "全家吃饭时间常像打仗，特别是桌上有挑食的孩子。BBC一期节目聊到：饭桌上的压力会把吃饭变成\"战斗\"。"
-        ],
-        [
-          "Researchers suggest that forcing children to finish everything on their plate often backfires. Giving kids some choice, like letting them pick between two vegetables, works better than commands.",
-          "研究发现，逼孩子把盘子吃光往往适得其反；给孩子一点选择权，比如在两样蔬菜里自己挑一样，比下命令更管用。"
-        ],
-        [
-          "The programme also points out that eating together without screens, and keeping the mood light, helps children build a healthier long-term relationship with food.",
-          "节目还提到：吃饭时放下手机、气氛轻松一点，能帮孩子和食物建立更健康的长期关系。"
-        ]
+        ["Robots are no longer just in films: friendly humanoid machines are being designed to keep people company at home.", "机器人不再只出现在电影里：设计者正打造友好的人形机器人来陪伴居家的人们。"],
+        ["One BBC programme asks whether people would accept a robot friend that chats, jokes and even seems to have 'a mind of its own'.", "BBC一档节目提问：人们能否接受一个会聊天、会开玩笑、甚至似乎'有自己的想法'的机器人朋友？"],
+        ["Designers say small touches, like a sassy tone or a splash of colour, make robots feel more expressive and likeable.", "设计者说，俏皮的语气或一抹色彩这类小细节，能让机器人显得更有表现力、更讨人喜欢。"]
       ],
       "tips": [
-        ["picky eater", "挑食的人"],
-        ["backfire", "适得其反、弄巧成拙"],
-        ["long-term", "长期的"]
+        ["humanoid", "人形的；类人的"],
+        ["be taken aback", "吃一惊；被吓一跳"],
+        ["a splash of colour", "一抹亮色；点睛之色"]
       ]
     },
     {
       "id": "d2",
-      "en": "E-rickshaws driving away pollution",
-      "zh": "电动三轮车：小小的电动车正在拯救城市空气",
-      "words": 300,
-      "dur": 360,
-      "vocab": 9,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2024/ep-240606",
+      "en": "The language of biscuits",
+      "zh": "饼干的英语说法",
+      "words": 100,
+      "dur": 60,
+      "vocab": 1100,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
       "body": [
-        [
-          "In many Indian cities, small motorised rickshaws used to fill the streets with smoke. Now more than half of these two- and three-wheelers are electric.",
-          "在印度许多城市，烧油的小三轮曾经满街冒烟；如今这类两轮、三轮车一半以上都换成电动的了。"
-        ],
-        [
-          "The BBC programme explains why the switch is so fast: electric rickshaws are cheap to run, easy to charge and perfect for short city trips.",
-          "节目解释了换电为什么这么快：电动三轮用车成本低、充电方便，特别适合城市里的短途接送。"
-        ],
-        [
-          "Cleaner wheels mean less smog, and children - who breathe closer to exhaust pipes - benefit the most. But charging with coal power remains a challenge.",
-          "车轮变干净，雾霾就变少，离汽车尾气最近的孩子受益最大；不过充电仍依赖煤电，还是个难题。"
-        ]
+        ["In the UK, biscuits are a serious topic: chocolate digestives, custard creams and jammie dodgers each have loyal fans.", "在英国，饼干是个严肃话题：巧克力消化饼、卡士达奶油饼和果酱夹心饼各有忠实粉丝。"],
+        ["One recent BBC episode explores why Britons love to 'nibble' on these sweet treats with a cup of tea.", "BBC最近一集探讨英国人为什么爱就着一杯茶'小口品尝'这些甜点。"],
+        ["The show also explains fun food words like 'mouth-watering' and 'connoisseur' that you can use in daily chat.", "节目还讲解了 mouth-watering（让人流口水的）和 connoisseur（行家）等有趣的美食词汇，日常聊天就能用。"]
       ],
       "tips": [
-        ["smog", "雾霾（烟+雾的合成词）"],
-        ["exhaust fumes", "汽车尾气"],
-        ["affordability", "买得起、负担得起"]
+        ["nibble", "小口咬；细细品尝"],
+        ["mouth-watering", "令人垂涎的"],
+        ["connoisseur", "行家；鉴赏家"]
       ]
     },
     {
       "id": "d3",
-      "en": "English In A Minute: four meanings of 'crash'",
-      "zh": "一分钟英语：crash 不只是\"崩溃\"",
-      "words": 130,
-      "dur": 60,
-      "vocab": 8,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/english-in-a-minute",
+      "en": "Naming 3D shapes in English",
+      "zh": "用英语说出常见立体图形",
+      "words": 95,
+      "dur": 55,
+      "vocab": 1000,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/q-and-a",
       "body": [
-        [
-          "'Crash' is not only about accidents. In one minute, BBC Learning English teaches four everyday uses of this small but busy word.",
-          "crash 可不只是\"出车祸\"。BBC一分钟英语用一分钟教你这个高频词的四种日常用法。"
-        ],
-        [
-          "A computer can crash, a car can crash into a wall, a party can be crashed by uninvited guests, and you can crash on a friend's sofa when you are tired.",
-          "电脑会 crash（死机），车会 crash into（撞上），不速之客是 crash a party（闯派对），累了还能 crash on a friend's sofa（睡朋友沙发）。"
-        ],
-        [
-          "Next time your laptop crashes before a deadline, you will at least know the right word to complain in English.",
-          "下次赶稿前电脑死机，你至少能用英语准确地吐槽一句。"
-        ]
+        ["How many three-dimensional shapes can you name in English? A recent BBC Q&A episode walks through the basics.", "你能用英语说出多少种立体图形？BBC最近一期问答节目带你过一遍基础说法。"],
+        ["It covers everyday words like 'cube', 'sphere', 'cylinder' and 'cone', with easy examples from daily life.", "节目讲解了 cube（正方体）、sphere（球体）、cylinder（圆柱）、cone（圆锥）等日常词汇，并配上生活中的简单例子。"],
+        ["It is a quick way to upgrade your English for maths homework, online shopping or even describing packaging.", "这是给英语升级的捷径——辅导数学作业、网购、描述包装都用得上。"]
       ],
       "tips": [
-        ["crash", "死机；撞车；崩溃"],
-        ["crash a party", "不请自来、蹭派对"],
-        ["crash on the sofa", "（累了随便）在沙发上睡一觉"]
+        ["cube", "正方体；立方"],
+        ["sphere", "球体"],
+        ["cylinder", "圆柱体"]
       ]
     },
     {
       "id": "d4",
-      "en": "English In A Minute: four meanings of 'extra'",
-      "zh": "一分钟英语：extra 不只是\"额外的\"",
-      "words": 130,
-      "dur": 60,
-      "vocab": 7,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/s5english_in_a_minute",
+      "en": "Turn on, switch on or boot up?",
+      "zh": "启动电器，三个说法怎么选？",
+      "words": 100,
+      "dur": 58,
+      "vocab": 1100,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/q-and-a",
       "body": [
-        [
-          "'Extra' usually means 'more than needed', but BBC Learning English shows four more ways to use it - including one that has nothing to do with extra things at all.",
-          "extra 通常表示\"多余的、额外的\"，但BBC一分钟英语教你另外几种用法——其中一种跟\"东西多不多\"完全没关系。"
-        ],
-        [
-          "You can work extra hours, order extra cheese, call someone 'extra' when they are being dramatic, and hear about extras - the actors with no lines in a film.",
-          "你可以 work extra hours（加班），点餐要 extra cheese（多加芝士），朋友太浮夸时说他 so extra，电影里没台词的小角色就叫 extras（群众演员）。"
-        ],
-        [
-          "A tiny word with big range - perfect for the last month of the year, when we all feel a bit extra busy.",
-          "一个小词，用法却很多——正好年底大家都格外忙（extra busy）的时候用得上。"
-        ]
+        ["Do you 'turn on', 'switch on' or 'boot up' your devices? BBC's Q&A series clears up the confusion.", "开电器到底用 turn on、switch on 还是 boot up？BBC问答系列帮你理清。"],
+        ["In general, turn on and switch on work for lights and appliances, while boot up is reserved for computers.", "简单说，turn on 和 switch on 用于电灯和家电，boot up 专属于电脑开机。"],
+        ["Knowing these small differences makes your tech talk sound natural instead of translated.", "分清这些小差别，让你聊科技话题时听起来地道，而不是'翻译腔'。"]
       ],
       "tips": [
-        ["work extra hours", "加班、超时工作"],
-        ["so extra", "太浮夸、戏太多（口语）"],
-        ["extra cheese", "多加一份芝士"]
+        ["boot up", "（电脑）开机启动"],
+        ["appliance", "家用电器"],
+        ["clear up", "澄清；解释清楚"]
       ]
     },
     {
       "id": "d5",
-      "en": "English In A Minute: four meanings of 'roll'",
-      "zh": "一分钟英语：roll 的出圈用法盘点",
-      "words": 130,
-      "dur": 60,
-      "vocab": 7,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/s5english_in_a_minute",
+      "en": "Does 'next Friday' mean this week or next?",
+      "zh": "next Friday 到底是哪个周五？",
+      "words": 98,
+      "dur": 56,
+      "vocab": 1050,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/q-and-a",
       "body": [
-        [
-          "If your English is 'on a roll', you are doing really well - and that is just one of the four uses of 'roll' in this one-minute BBC video.",
-          "如果你的英语正 on a roll（状态爆棚、连战连捷），说明你最近学得特别顺——这只是BBC一分钟视频里 roll 四种用法中的一种。"
-        ],
-        [
-          "You can roll out a new plan, roll with the punches when life gets hard, roll your eyes at a bad joke, or roll over an old debt to next month.",
-          "你可以 roll out（推出新计划），日子难时 roll with the punches（见招拆招），听到烂笑话 roll your eyes（翻白眼），或者把旧债 roll over（延期到下个月）。"
-        ],
-        [
-          "Learn them once and you will be on a roll every time someone mentions the word.",
-          "一次学会，以后谁提 roll 你都稳稳接住。"
-        ]
+        ["Does 'next Friday' mean the Friday of this week or the one after? It confuses even native speakers.", "next Friday 是指这周五还是下周五？连母语者都会被绕晕。"],
+        ["A BBC episode explains how to avoid misunderstandings by saying the exact date instead of relying on 'next' and 'last'.", "BBC有一集教你怎么避坑：说清具体日期，别只靠 next 和 last。"],
+        ["The tip is useful for work chats, appointments and any plan you really do not want to miss.", "这个技巧对工作沟通、约时间和任何你不想错过的安排都特别有用。"]
       ],
       "tips": [
-        ["on a roll", "状态正佳、连连得手"],
-        ["roll with the punches", "见招拆招、扛得住"],
-        ["roll out", "正式推出、上线"]
+        ["time expression", "时间表达方式"],
+        ["misunderstanding", "误会；理解错误"],
+        ["rely on", "依赖；指望"]
       ]
     }
   ]
