@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "source": "每日9点·BBC热点选题灵感",
   "articles": [
     {
       "id": "d1",
-      "en": "Would you like a robot companion?",
-      "zh": "你想要一个机器人伙伴吗？",
-      "words": 105,
-      "dur": 62,
-      "vocab": 1200,
+      "en": "Is ignoring someone ever OK?",
+      "zh": "已读不回，到底算不算一种伤害？",
+      "words": 112,
+      "dur": 64,
+      "vocab": 1300,
       "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
       "body": [
-        ["Robots are no longer just in films: friendly humanoid machines are being designed to keep people company at home.", "机器人不再只出现在电影里：设计者正打造友好的人形机器人来陪伴居家的人们。"],
-        ["One BBC programme asks whether people would accept a robot friend that chats, jokes and even seems to have 'a mind of its own'.", "BBC一档节目提问：人们能否接受一个会聊天、会开玩笑、甚至似乎'有自己的想法'的机器人朋友？"],
-        ["Designers say small touches, like a sassy tone or a splash of colour, make robots feel more expressive and likeable.", "设计者说，俏皮的语气或一抹色彩这类小细节，能让机器人显得更有表现力、更讨人喜欢。"]
+        ["Ghosting means suddenly cutting off all contact with someone, with no explanation at all. The presenters open by asking whether staying silent can ever be the kinder choice.", "Ghosting 指的是突然切断和一个人的所有联系，连一句解释都没有。节目一开场就抛出问题：保持沉默，有没有可能是更温柔的选择？"],
+        ["Some people argue that a quick honest message is fairer than disappearing, while others say silence can be self-protection when a relationship feels unsafe or exhausting.", "有人觉得，发一条简短而诚实的消息，比直接消失更体面；也有人说，当一段关系让人不安或心力交瘁时，沉默其实是一种自我保护。"],
+        ["The discussion also looks at how being ignored affects our self-esteem, and offers useful phrases for talking about this very modern problem in everyday English.", "节目还聊到被无视会怎样打击人的自尊，并给了一组实用表达，方便你用日常英语聊这个很现代的问题。"]
       ],
       "tips": [
-        ["humanoid", "人形的；类人的"],
-        ["be taken aback", "吃一惊；被吓一跳"],
-        ["a splash of colour", "一抹亮色；点睛之色"]
+        ["ghost someone", "突然失联、人间蒸发（不回消息就消失）"],
+        ["cut off contact", "切断联系"],
+        ["self-esteem", "自尊心"]
       ]
     },
     {
       "id": "d2",
-      "en": "The language of biscuits",
-      "zh": "饼干的英语说法",
-      "words": 100,
-      "dur": 60,
+      "en": "Who are the trolls online?",
+      "zh": "网上那些'喷子'到底是什么人？",
+      "words": 98,
+      "dur": 55,
       "vocab": 1100,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/english-in-a-minute",
       "body": [
-        ["In the UK, biscuits are a serious topic: chocolate digestives, custard creams and jammie dodgers each have loyal fans.", "在英国，饼干是个严肃话题：巧克力消化饼、卡士达奶油饼和果酱夹心饼各有忠实粉丝。"],
-        ["One recent BBC episode explores why Britons love to 'nibble' on these sweet treats with a cup of tea.", "BBC最近一集探讨英国人为什么爱就着一杯茶'小口品尝'这些甜点。"],
-        ["The show also explains fun food words like 'mouth-watering' and 'connoisseur' that you can use in daily chat.", "节目还讲解了 mouth-watering（让人流口水的）和 connoisseur（行家）等有趣的美食词汇，日常聊天就能用。"]
+        ["A troll is someone who posts rude or provoking messages online just to stir up trouble, not because they really believe what they write.", "troll 指在网上专门发无礼或挑衅留言、只为搅局的人，他们并不真的相信自己写的东西。"],
+        ["The one-minute video explains where the word came from and how it travelled from a fishing term into everyday internet language.", "这期一分钟视频讲了这个词的来历，以及它怎么从钓鱼术语一路变成了日常网络用语。"],
+        ["It also shows the phrase 'don't feed the trolls', which reminds us that replying often gives troublemakers exactly what they want.", "视频还讲了 'don't feed the trolls'（别喂喷子）这个说法，提醒我们：去回复往往正好给了捣乱的人想要的东西。"]
       ],
       "tips": [
-        ["nibble", "小口咬；细细品尝"],
-        ["mouth-watering", "令人垂涎的"],
-        ["connoisseur", "行家；鉴赏家"]
+        ["feed the trolls", "回复喷子、给喷子递话把"],
+        ["provoke", "挑衅、故意激怒"],
+        ["stir up trouble", "挑事、制造麻烦"]
       ]
     },
     {
       "id": "d3",
-      "en": "Naming 3D shapes in English",
-      "zh": "用英语说出常见立体图形",
-      "words": 95,
-      "dur": 55,
-      "vocab": 1000,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/q-and-a",
+      "en": "Four meanings of 'tip'",
+      "zh": "小小的 tip，竟然有四种意思",
+      "words": 105,
+      "dur": 58,
+      "vocab": 1200,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/english-in-a-minute",
       "body": [
-        ["How many three-dimensional shapes can you name in English? A recent BBC Q&A episode walks through the basics.", "你能用英语说出多少种立体图形？BBC最近一期问答节目带你过一遍基础说法。"],
-        ["It covers everyday words like 'cube', 'sphere', 'cylinder' and 'cone', with easy examples from daily life.", "节目讲解了 cube（正方体）、sphere（球体）、cylinder（圆柱）、cone（圆锥）等日常词汇，并配上生活中的简单例子。"],
-        ["It is a quick way to upgrade your English for maths homework, online shopping or even describing packaging.", "这是给英语升级的捷径——辅导数学作业、网购、描述包装都用得上。"]
+        ["Most learners first meet 'tip' as a small piece of advice, like a useful tip for learning English or for saving money.", "大多数学英语的人最早认识 tip，是把它当成'小建议'，比如学英语的实用小贴士、省钱小妙招。"],
+        ["But this little word can also mean the pointed end of something, a small amount of money you leave for good service, or a gentle tilt of your body or an object.", "但这个小词还可以指东西的尖端、为服务好而留下的一笔小费，或者身体、物体轻轻一倾的动作。"],
+        ["Once you know all four, sentences like 'the tip of the iceberg' or 'tip your hat' stop feeling strange and start making sense.", "四种意思都弄懂以后，像 'the tip of the iceberg'（冰山一角）或 'tip your hat'（脱帽致意）这样的句子，就不会再让你一头雾水了。"]
       ],
       "tips": [
-        ["cube", "正方体；立方"],
-        ["sphere", "球体"],
-        ["cylinder", "圆柱体"]
+        ["a useful tip", "一条实用建议"],
+        ["the tip of the iceberg", "冰山一角（问题的极小部分）"],
+        ["leave a tip", "留小费"]
       ]
     },
     {
       "id": "d4",
-      "en": "Turn on, switch on or boot up?",
-      "zh": "启动电器，三个说法怎么选？",
-      "words": 100,
-      "dur": 58,
-      "vocab": 1100,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/q-and-a",
+      "en": "Business jargon at work",
+      "zh": "职场黑话，听懂了才算入行",
+      "words": 102,
+      "dur": 57,
+      "vocab": 1400,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
       "body": [
-        ["Do you 'turn on', 'switch on' or 'boot up' your devices? BBC's Q&A series clears up the confusion.", "开电器到底用 turn on、switch on 还是 boot up？BBC问答系列帮你理清。"],
-        ["In general, turn on and switch on work for lights and appliances, while boot up is reserved for computers.", "简单说，turn on 和 switch on 用于电灯和家电，boot up 专属于电脑开机。"],
-        ["Knowing these small differences makes your tech talk sound natural instead of translated.", "分清这些小差别，让你聊科技话题时听起来地道，而不是'翻译腔'。"]
+        ["Business jargon is the shorthand people use at work, such as 'think outside the box' or 'take the helicopter view' when they want a bigger picture.", "职场黑话是上班族常用的行话说法，比如想让你换个思路时说 'think outside the box'（跳出框框想），想看全局时说 'take the helicopter view'（坐直升机看全局）。"],
+        ["The programme asks why offices love these phrases and how they can make a simple idea sound far more impressive than it really is.", "节目探讨了办公室为什么这么爱用这类说法，以及它们怎么把一个其实很简单的想法，讲得比实际高级得多。"],
+        ["It also warns that too much jargon can shut people out, and suggests situations where plain, everyday English simply works better.", "节目也提醒，行话堆太多反而把人挡在门外，并指出有些场合用朴素的大白话反而更有效。"]
       ],
       "tips": [
-        ["boot up", "（电脑）开机启动"],
-        ["appliance", "家用电器"],
-        ["clear up", "澄清；解释清楚"]
+        ["think outside the box", "跳出固有思维、换个思路"],
+        ["the big picture", "全局、整体情况"],
+        ["jargon", "行话、专业术语"]
       ]
     },
     {
       "id": "d5",
-      "en": "Does 'next Friday' mean this week or next?",
-      "zh": "next Friday 到底是哪个周五？",
-      "words": 98,
-      "dur": 56,
-      "vocab": 1050,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/q-and-a",
+      "en": "Words that sound like what they mean",
+      "zh": "像声又像意的词：拟声词趣谈",
+      "words": 96,
+      "dur": 53,
+      "vocab": 1150,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
       "body": [
-        ["Does 'next Friday' mean the Friday of this week or the one after? It confuses even native speakers.", "next Friday 是指这周五还是下周五？连母语者都会被绕晕。"],
-        ["A BBC episode explains how to avoid misunderstandings by saying the exact date instead of relying on 'next' and 'last'.", "BBC有一集教你怎么避坑：说清具体日期，别只靠 next 和 last。"],
-        ["The tip is useful for work chats, appointments and any plan you really do not want to miss.", "这个技巧对工作沟通、约时间和任何你不想错过的安排都特别有用。"]
+        ["Onomatopoeia is a long word for something fun: words that sound like the noise they describe, such as 'buzz' for a bee or 'sizzle' for food in a hot pan.", "Onomatopoeia（拟声词）是个很长的词，说的却是件好玩的事：读音就像它描述的声音，比如蜜蜂的 buzz（嗡嗡）、热锅里食物的 sizzle（滋滋）。"],
+        ["The episode shows how different languages hear the very same sound in different ways, so a dog's bark is not written the same everywhere in the world.", "节目展示了不同语言听到同一个声音会有不同的'听法'，所以狗叫声在世界各地写出来并不一样。"],
+        ["It is a light-hearted way to grow your vocabulary and to notice the music hiding inside everyday English.", "这是一种轻松的词汇积累方式，也让你留意到日常英语里藏着的那点'音乐感'。"]
       ],
       "tips": [
-        ["time expression", "时间表达方式"],
-        ["misunderstanding", "误会；理解错误"],
-        ["rely on", "依赖；指望"]
+        ["onomatopoeia", "拟声词"],
+        ["buzz", "嗡嗡声；发嗡嗡声"],
+        ["sizzle", "滋滋声（煎炸时）"]
       ]
     }
   ]
