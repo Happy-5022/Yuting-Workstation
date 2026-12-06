@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "source": "每日9点·BBC热点选题灵感",
   "articles": [
     {
       "id": "d1",
-      "en": "Is ignoring someone ever OK?",
-      "zh": "已读不回，到底算不算一种伤害？",
-      "words": 112,
-      "dur": 64,
-      "vocab": 1300,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+      "en": "How do you humbly reply to 'thank you'?",
+      "zh": "别人说谢谢，怎么谦虚又不尴尬地回？",
+      "words": 108,
+      "dur": 62,
+      "vocab": 1200,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/q-and-a",
       "body": [
-        ["Ghosting means suddenly cutting off all contact with someone, with no explanation at all. The presenters open by asking whether staying silent can ever be the kinder choice.", "Ghosting 指的是突然切断和一个人的所有联系，连一句解释都没有。节目一开场就抛出问题：保持沉默，有没有可能是更温柔的选择？"],
-        ["Some people argue that a quick honest message is fairer than disappearing, while others say silence can be self-protection when a relationship feels unsafe or exhausting.", "有人觉得，发一条简短而诚实的消息，比直接消失更体面；也有人说，当一段关系让人不安或心力交瘁时，沉默其实是一种自我保护。"],
-        ["The discussion also looks at how being ignored affects our self-esteem, and offers useful phrases for talking about this very modern problem in everyday English.", "节目还聊到被无视会怎样打击人的自尊，并给了一组实用表达，方便你用日常英语聊这个很现代的问题。"]
+        ["When someone thanks you, a simple 'you're welcome' always works, but English also has softer, warmer ways to reply.", "别人向你道谢时，一句 you're welcome 永远没错，但英语里还有更柔和、更温暖的回应方式。"],
+        ["Phrases like 'it's my pleasure' or 'happy to help' can sound more sincere, especially in a work or service setting.", "像 it's my pleasure 或 happy to help 这样的说法听起来更真诚，尤其是在工作或服务场合。"],
+        ["The programme also explains when a quick 'no worries' feels natural, and when a slightly more formal reply fits better.", "节目还讲了什么时候随口一句 no worries 很自然，什么时候稍正式一点的回应更合适。"]
       ],
       "tips": [
-        ["ghost someone", "突然失联、人间蒸发（不回消息就消失）"],
-        ["cut off contact", "切断联系"],
-        ["self-esteem", "自尊心"]
+        ["It's my pleasure", "我的荣幸（礼貌回应感谢）"],
+        ["Happy to help", "乐意帮忙"],
+        ["No worries", "没事儿、别客气（口语）"]
       ]
     },
     {
       "id": "d2",
-      "en": "Who are the trolls online?",
-      "zh": "网上那些'喷子'到底是什么人？",
-      "words": 98,
-      "dur": 55,
-      "vocab": 1100,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/english-in-a-minute",
+      "en": "Sales or retail — what's the difference?",
+      "zh": "sales 和 retail 到底差在哪儿？",
+      "words": 105,
+      "dur": 60,
+      "vocab": 1150,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/q-and-a",
       "body": [
-        ["A troll is someone who posts rude or provoking messages online just to stir up trouble, not because they really believe what they write.", "troll 指在网上专门发无礼或挑衅留言、只为搅局的人，他们并不真的相信自己写的东西。"],
-        ["The one-minute video explains where the word came from and how it travelled from a fishing term into everyday internet language.", "这期一分钟视频讲了这个词的来历，以及它怎么从钓鱼术语一路变成了日常网络用语。"],
-        ["It also shows the phrase 'don't feed the trolls', which reminds us that replying often gives troublemakers exactly what they want.", "视频还讲了 'don't feed the trolls'（别喂喷子）这个说法，提醒我们：去回复往往正好给了捣乱的人想要的东西。"]
+        ["Sales is the broad activity of selling anything, while retail specifically means selling goods to ordinary customers in shops or online.", "sales 指广义的'销售'行为，而 retail 专指通过门店或网络把商品卖给普通顾客，也就是'零售'。"],
+        ["A salesperson might sell cars to businesses, but a shop assistant in a retail store deals directly with everyday shoppers.", "销售人员可能把车卖给企业客户，而零售店的店员直接面对日常顾客。"],
+        ["Knowing the difference helps you describe your job more accurately, whether you work in a big shop or a small stall.", "弄清区别能让你更准确地描述自己的工作，不管你是在大商场还是小摊位。"]
       ],
       "tips": [
-        ["feed the trolls", "回复喷子、给喷子递话把"],
-        ["provoke", "挑衅、故意激怒"],
-        ["stir up trouble", "挑事、制造麻烦"]
+        ["retail", "零售（面向普通消费者）"],
+        ["salesperson", "销售人员"],
+        ["wholesale", "批发（与零售相对）"]
       ]
     },
     {
       "id": "d3",
-      "en": "Four meanings of 'tip'",
-      "zh": "小小的 tip，竟然有四种意思",
-      "words": 105,
-      "dur": 58,
-      "vocab": 1200,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/english-in-a-minute",
+      "en": "Full-time, part-time, permanent, temporary — which is which?",
+      "zh": "全职、兼职、长期、临时，英文怎么说清？",
+      "words": 110,
+      "dur": 63,
+      "vocab": 1250,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/q-and-a",
       "body": [
-        ["Most learners first meet 'tip' as a small piece of advice, like a useful tip for learning English or for saving money.", "大多数学英语的人最早认识 tip，是把它当成'小建议'，比如学英语的实用小贴士、省钱小妙招。"],
-        ["But this little word can also mean the pointed end of something, a small amount of money you leave for good service, or a gentle tilt of your body or an object.", "但这个小词还可以指东西的尖端、为服务好而留下的一笔小费，或者身体、物体轻轻一倾的动作。"],
-        ["Once you know all four, sentences like 'the tip of the iceberg' or 'tip your hat' stop feeling strange and start making sense.", "四种意思都弄懂以后，像 'the tip of the iceberg'（冰山一角）或 'tip your hat'（脱帽致意）这样的句子，就不会再让你一头雾水了。"]
+        ["Full-time and part-time describe how many hours you work, while permanent and temporary describe how long the job lasts.", "full-time 和 part-time 说的是工作时长，permanent 和 temporary 说的是这份工作能做多久。"],
+        ["A part-time job can still be permanent, and a full-time job can be temporary — the two pairs are independent.", "兼职也可以是长期稳定的，全职也可能是临时的——这两组概念互不冲突。"],
+        ["The programme uses real job ads to show how these words appear in a contract, which is handy if you are reading an English offer.", "节目用真实招聘广告展示这些词在合同里怎么写，看英文录用通知时很实用。"]
       ],
       "tips": [
-        ["a useful tip", "一条实用建议"],
-        ["the tip of the iceberg", "冰山一角（问题的极小部分）"],
-        ["leave a tip", "留小费"]
+        ["full-time", "全职"],
+        ["part-time", "兼职"],
+        ["temporary contract", "临时合同"]
       ]
     },
     {
       "id": "d4",
-      "en": "Business jargon at work",
-      "zh": "职场黑话，听懂了才算入行",
-      "words": 102,
-      "dur": 57,
-      "vocab": 1400,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+      "en": "Trace, source, track — words about finding origins",
+      "zh": "trace、source、track：追根溯源的三个词",
+      "words": 106,
+      "dur": 61,
+      "vocab": 1180,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/q-and-a",
       "body": [
-        ["Business jargon is the shorthand people use at work, such as 'think outside the box' or 'take the helicopter view' when they want a bigger picture.", "职场黑话是上班族常用的行话说法，比如想让你换个思路时说 'think outside the box'（跳出框框想），想看全局时说 'take the helicopter view'（坐直升机看全局）。"],
-        ["The programme asks why offices love these phrases and how they can make a simple idea sound far more impressive than it really is.", "节目探讨了办公室为什么这么爱用这类说法，以及它们怎么把一个其实很简单的想法，讲得比实际高级得多。"],
-        ["It also warns that too much jargon can shut people out, and suggests situations where plain, everyday English simply works better.", "节目也提醒，行话堆太多反而把人挡在门外，并指出有些场合用朴素的大白话反而更有效。"]
+        ["These three words all relate to where something comes from, but they are used in slightly different situations.", "这三个词都和'东西从哪来'有关，但用法场景各有不同。"],
+        ["To trace something means to follow its history or path back to the beginning, like tracing a family tree.", "trace 指顺着历史或路径往回找到起点，比如追溯家谱。"],
+        ["Source often points to the original place a thing comes from, while track means to follow its movement over time.", "source 常指事物的原始出处，而 track 强调跟着它的移动轨迹。"]
       ],
       "tips": [
-        ["think outside the box", "跳出固有思维、换个思路"],
-        ["the big picture", "全局、整体情况"],
-        ["jargon", "行话、专业术语"]
+        ["trace back to", "追溯到"],
+        ["source", "来源、出处"],
+        ["keep track of", "跟踪、记录"]
       ]
     },
     {
       "id": "d5",
-      "en": "Words that sound like what they mean",
-      "zh": "像声又像意的词：拟声词趣谈",
-      "words": 96,
-      "dur": 53,
-      "vocab": 1150,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+      "en": "Roller-skating is rolling back into fashion",
+      "zh": "轮滑又潮回来了",
+      "words": 109,
+      "dur": 62,
+      "vocab": 1220,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/lingohack",
       "body": [
-        ["Onomatopoeia is a long word for something fun: words that sound like the noise they describe, such as 'buzz' for a bee or 'sizzle' for food in a hot pan.", "Onomatopoeia（拟声词）是个很长的词，说的却是件好玩的事：读音就像它描述的声音，比如蜜蜂的 buzz（嗡嗡）、热锅里食物的 sizzle（滋滋）。"],
-        ["The episode shows how different languages hear the very same sound in different ways, so a dog's bark is not written the same everywhere in the world.", "节目展示了不同语言听到同一个声音会有不同的'听法'，所以狗叫声在世界各地写出来并不一样。"],
-        ["It is a light-hearted way to grow your vocabulary and to notice the music hiding inside everyday English.", "这是一种轻松的词汇积累方式，也让你留意到日常英语里藏着的那点'音乐感'。"]
+        ["Roller-skating, once a childhood hobby, is becoming popular again among adults looking for a fun way to exercise.", "轮滑曾是小时候的爱好，如今又在想找有趣锻炼方式的成年人中重新流行起来。"],
+        ["The video meets skaters who say the mix of movement and music helps them forget work stress and feel light-hearted.", "视频采访了几位滑手，他们说运动配上音乐，能让人忘掉工作压力、心情变轻松。"],
+        ["It also teaches useful words about new hobbies, such as taking something up and getting the hang of it.", "视频还教了一些聊新爱好的实用词，比如 taking something up（开始尝试）和 getting the hang of it（掌握窍门）。"]
       ],
       "tips": [
-        ["onomatopoeia", "拟声词"],
-        ["buzz", "嗡嗡声；发嗡嗡声"],
-        ["sizzle", "滋滋声（煎炸时）"]
+        ["take up (a hobby)", "开始培养（某爱好）"],
+        ["get the hang of it", "掌握窍门、上手了"],
+        ["comeback", "回归、重新流行"]
       ]
     }
   ]
