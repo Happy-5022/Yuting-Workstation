@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "source": "每日9点·BBC热点选题灵感",
   "articles": [
     {
       "id": "d1",
-      "en": "How do you humbly reply to 'thank you'?",
-      "zh": "别人说谢谢，怎么谦虚又不尴尬地回？",
-      "words": 108,
-      "dur": 62,
-      "vocab": 1200,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/q-and-a",
+      "en": "Tiny plastic, big questions",
+      "zh": "微塑料这么小，真的会影响健康吗？",
+      "words": 102,
+      "dur": 68,
+      "vocab": 1400,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261119",
       "body": [
-        ["When someone thanks you, a simple 'you're welcome' always works, but English also has softer, warmer ways to reply.", "别人向你道谢时，一句 you're welcome 永远没错，但英语里还有更柔和、更温暖的回应方式。"],
-        ["Phrases like 'it's my pleasure' or 'happy to help' can sound more sincere, especially in a work or service setting.", "像 it's my pleasure 或 happy to help 这样的说法听起来更真诚，尤其是在工作或服务场合。"],
-        ["The programme also explains when a quick 'no worries' feels natural, and when a slightly more formal reply fits better.", "节目还讲了什么时候随口一句 no worries 很自然，什么时候稍正式一点的回应更合适。"]
+        ["Microplastics are tiny pieces of plastic found in many places, including food and drinking water.", "微塑料是极小的塑料颗粒，在食物和饮用水等很多地方都能发现。"],
+        ["Scientists are studying how they enter our bodies and whether long-term exposure may affect our health.", "科学家正在研究它们如何进入人体，以及长期接触是否可能影响健康。"],
+        ["The evidence is still developing, so it is sensible to follow reliable advice rather than panic over every headline.", "相关证据仍在积累，因此更合理的做法是参考可靠建议，而不是看到每个标题就恐慌。"]
       ],
       "tips": [
-        ["It's my pleasure", "我的荣幸（礼貌回应感谢）"],
-        ["Happy to help", "乐意帮忙"],
-        ["No worries", "没事儿、别客气（口语）"]
+        ["Microplastics", "微塑料"],
+        ["Long-term exposure", "长期接触"],
+        ["Reliable advice", "可靠的建议"]
       ]
     },
     {
       "id": "d2",
-      "en": "Sales or retail — what's the difference?",
-      "zh": "sales 和 retail 到底差在哪儿？",
-      "words": 105,
-      "dur": 60,
-      "vocab": 1150,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/q-and-a",
+      "en": "What can different generations learn from each other?",
+      "zh": "不同年代的人相处，能互相学到什么？",
+      "words": 106,
+      "dur": 70,
+      "vocab": 1450,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261112",
       "body": [
-        ["Sales is the broad activity of selling anything, while retail specifically means selling goods to ordinary customers in shops or online.", "sales 指广义的'销售'行为，而 retail 专指通过门店或网络把商品卖给普通顾客，也就是'零售'。"],
-        ["A salesperson might sell cars to businesses, but a shop assistant in a retail store deals directly with everyday shoppers.", "销售人员可能把车卖给企业客户，而零售店的店员直接面对日常顾客。"],
-        ["Knowing the difference helps you describe your job more accurately, whether you work in a big shop or a small stall.", "弄清区别能让你更准确地描述自己的工作，不管你是在大商场还是小摊位。"]
+        ["People from different generations often grow up with different habits, technologies and expectations.", "不同年代的人往往在习惯、科技使用和期待上成长于不同环境。"],
+        ["Spending time together can create useful exchanges, such as older people sharing experience and younger people explaining new tools.", "相处能带来有益交流，比如年长者分享经验，年轻人解释新工具。"],
+        ["The key is curiosity and respect: asking questions without assuming that one generation has all the answers.", "关键是好奇心和尊重：多提问，但不要认定某一代人什么都知道。"]
       ],
       "tips": [
-        ["retail", "零售（面向普通消费者）"],
-        ["salesperson", "销售人员"],
-        ["wholesale", "批发（与零售相对）"]
+        ["Different generations", "不同的世代"],
+        ["Useful exchanges", "有益的交流"],
+        ["Have all the answers", "知道所有答案"]
       ]
     },
     {
       "id": "d3",
-      "en": "Full-time, part-time, permanent, temporary — which is which?",
-      "zh": "全职、兼职、长期、临时，英文怎么说清？",
-      "words": 110,
-      "dur": 63,
-      "vocab": 1250,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/q-and-a",
+      "en": "Could vaccines help treat cancer?",
+      "zh": "疫苗未来也可能用来治疗癌症吗？",
+      "words": 104,
+      "dur": 70,
+      "vocab": 1600,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261105",
       "body": [
-        ["Full-time and part-time describe how many hours you work, while permanent and temporary describe how long the job lasts.", "full-time 和 part-time 说的是工作时长，permanent 和 temporary 说的是这份工作能做多久。"],
-        ["A part-time job can still be permanent, and a full-time job can be temporary — the two pairs are independent.", "兼职也可以是长期稳定的，全职也可能是临时的——这两组概念互不冲突。"],
-        ["The programme uses real job ads to show how these words appear in a contract, which is handy if you are reading an English offer.", "节目用真实招聘广告展示这些词在合同里怎么写，看英文录用通知时很实用。"]
+        ["Vaccines are usually associated with preventing infections, but researchers are also exploring their use against cancer.", "疫苗通常用于预防感染，但研究人员也在探索用疫苗对抗癌症。"],
+        ["Some approaches aim to train the immune system to recognise particular cancer cells more clearly.", "一些方法旨在训练免疫系统，让它更清楚地识别特定的癌细胞。"],
+        ["This research is promising, although many treatments are still being tested and are not routine care.", "这一研究很有前景，但许多疗法仍在试验阶段，尚未成为常规治疗。"]
       ],
       "tips": [
-        ["full-time", "全职"],
-        ["part-time", "兼职"],
-        ["temporary contract", "临时合同"]
+        ["Be associated with", "与……有关"],
+        ["Immune system", "免疫系统"],
+        ["Routine care", "常规治疗"]
       ]
     },
     {
       "id": "d4",
-      "en": "Trace, source, track — words about finding origins",
-      "zh": "trace、source、track：追根溯源的三个词",
-      "words": 106,
-      "dur": 61,
-      "vocab": 1180,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/q-and-a",
+      "en": "Can what you eat affect your sleep?",
+      "zh": "晚上吃什么，真的会影响睡眠吗？",
+      "words": 98,
+      "dur": 65,
+      "vocab": 1300,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261022",
       "body": [
-        ["These three words all relate to where something comes from, but they are used in slightly different situations.", "这三个词都和'东西从哪来'有关，但用法场景各有不同。"],
-        ["To trace something means to follow its history or path back to the beginning, like tracing a family tree.", "trace 指顺着历史或路径往回找到起点，比如追溯家谱。"],
-        ["Source often points to the original place a thing comes from, while track means to follow its movement over time.", "source 常指事物的原始出处，而 track 强调跟着它的移动轨迹。"]
+        ["Sleep can be influenced by several habits, including what and when you eat in the evening.", "睡眠会受到多种习惯影响，包括晚上吃什么、什么时候吃。"],
+        ["Large meals and caffeine late in the day may make it harder for some people to relax and fall asleep.", "对一些人来说，晚餐吃得过多或太晚摄入咖啡因，可能会更难放松和入睡。"],
+        ["A simple evening routine and attention to your own reactions can be more useful than following strict food rules.", "简单的晚间习惯，加上留意自己的身体反应，可能比遵守严苛的饮食规则更有用。"]
       ],
       "tips": [
-        ["trace back to", "追溯到"],
-        ["source", "来源、出处"],
-        ["keep track of", "跟踪、记录"]
+        ["Fall asleep", "入睡"],
+        ["Late in the day", "一天中较晚的时候"],
+        ["Follow strict rules", "遵守严格的规则"]
       ]
     },
     {
       "id": "d5",
-      "en": "Roller-skating is rolling back into fashion",
-      "zh": "轮滑又潮回来了",
-      "words": 109,
-      "dur": 62,
-      "vocab": 1220,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/lingohack",
+      "en": "Is air conditioning the answer to a hotter world?",
+      "zh": "天气越来越热，空调是万能答案吗？",
+      "words": 103,
+      "dur": 69,
+      "vocab": 1500,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261029",
       "body": [
-        ["Roller-skating, once a childhood hobby, is becoming popular again among adults looking for a fun way to exercise.", "轮滑曾是小时候的爱好，如今又在想找有趣锻炼方式的成年人中重新流行起来。"],
-        ["The video meets skaters who say the mix of movement and music helps them forget work stress and feel light-hearted.", "视频采访了几位滑手，他们说运动配上音乐，能让人忘掉工作压力、心情变轻松。"],
-        ["It also teaches useful words about new hobbies, such as taking something up and getting the hang of it.", "视频还教了一些聊新爱好的实用词，比如 taking something up（开始尝试）和 getting the hang of it（掌握窍门）。"]
+        ["Air conditioning can protect people from dangerous heat, especially during extreme weather.", "空调能帮助人们抵御危险的高温，在极端天气中尤其重要。"],
+        ["However, widespread use also raises questions about energy demand, cost and the heat released outdoors.", "但大量使用空调也带来能源需求、费用和向室外排热等问题。"],
+        ["A better approach may combine cooling with shade, thoughtful building design and other practical ways to stay safe.", "更好的办法可能是把制冷与遮阴、合理的建筑设计和其它防暑措施结合起来。"]
       ],
       "tips": [
-        ["take up (a hobby)", "开始培养（某爱好）"],
-        ["get the hang of it", "掌握窍门、上手了"],
-        ["comeback", "回归、重新流行"]
+        ["Extreme weather", "极端天气"],
+        ["Energy demand", "能源需求"],
+        ["Building design", "建筑设计"]
       ]
     }
   ]
