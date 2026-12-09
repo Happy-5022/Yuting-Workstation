@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "source": "每日9点·BBC热点选题灵感",
   "articles": [
     {
       "id": "d1",
-      "en": "Itching to get started",
-      "zh": "迫不及待想开始，英语怎么说？",
-      "words": 96,
-      "dur": 64,
-      "vocab": 1350,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-261207",
+      "en": "How do we adapt to the cold?",
+      "zh": "天冷时，身体是怎么适应的？",
+      "words": 98,
+      "dur": 65,
+      "vocab": 1380,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260319",
       "body": [
-        ["When you are itching to do something, you feel a strong, impatient wish to start it soon.", "be itching to do something 形容你特别想、等不及要开始做某件事。"],
-        ["People often use it for exciting plans, such as a trip, a new project or a skill they have wanted to try for a long time.", "它常用来说明令人期待的计划，比如一次旅行、一个新项目，或一门想学很久的技能。"],
-        ["The phrase sounds warm and informal, so it fits friendly conversation better than a formal report or an official email.", "这个说法亲切又口语，更适合朋友闲聊，而不是正式报告或工作邮件。"]
+        ["When the temperature drops, the human body quietly starts to adjust in order to keep its core warm.", "气温下降时，人体会悄悄开始调节，好让核心部位保持温暖。"],
+        ["Blood vessels near the skin narrow, and we may shiver, which is really just muscles moving fast to make extra heat.", "皮肤附近的血管会收缩，我们可能会打哆嗦，那其实只是肌肉快速运动来产生额外的热量。"],
+        ["People also rely on habits such as layering clothes, warm food and shelter, so culture helps us cope as much as biology does.", "人们还会靠多穿几层、吃热食和待在室内等习惯，所以在御寒这件事上，文化和生理一样重要。"]
       ],
       "tips": [
-        ["Be itching to", "迫不及待想（做某事）"],
-        ["Impatient wish", "等不及的心情"],
-        ["Formal report", "正式报告"]
+        ["Adapt to the cold", "适应寒冷"],
+        ["Blood vessel", "血管"],
+        ["Layer up", "多穿几层、叠穿"]
       ]
     },
     {
       "id": "d2",
-      "en": "One word, many jobs: beat",
-      "zh": "beat 一个词，好几种用法",
-      "words": 100,
-      "dur": 66,
-      "vocab": 1400,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/english-in-a-minute/ep-261117",
+      "en": "Is social media dead?",
+      "zh": "社交媒体真的凉了吗？",
+      "words": 101,
+      "dur": 67,
+      "vocab": 1420,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260108",
       "body": [
-        ["A small word like beat can do several different jobs depending on the sentence around it.", "像 beat 这样的小词，会随句子不同承担好几种意思。"],
-        ["It can describe winning against someone, a regular pulse or rhythm, and the feeling of being completely tired out.", "它可以表示打败对手、有节奏的跳动，也可以形容累到不行的状态。"],
-        ["Instead of memorising a long list, try learning each meaning inside a short, real example you might actually say.", "与其死背一长串释义，不如把每个意思放进一句你真会说的话里来记。"]
+        ["Some people argue that social media is losing its shine, as feeds feel repetitive and lively conversations move elsewhere.", "有人认为社交媒体正在失去光彩，因为信息流越来越重复，热闹的讨论也搬去了别处。"],
+        ["Others say it is not dying but changing: smaller, more private groups are replacing the huge public square.", "另一些人则说它并没有消亡，而是在变化：更小、更私密的小群正在取代巨大的公共广场。"],
+        ["AI is part of the story too, since generated posts and images make people question what is real and worth their attention.", "AI也是其中一环——生成的帖子和图片让人怀疑什么是真实的、什么值得关注。"]
       ],
       "tips": [
-        ["Beat someone", "打败某人"],
-        ["A steady beat", "稳定的节拍"],
-        ["Feeling beat", "累坏了（口语）"]
+        ["Lose its shine", "失去光彩、不再吸引人"],
+        ["Public square", "公共广场（比喻公开讨论场）"],
+        ["Worth someone's attention", "值得某人关注"]
       ]
     },
     {
       "id": "d3",
-      "en": "Left to your own devices",
-      "zh": "没人管你时，反而更自在？",
-      "words": 98,
-      "dur": 65,
-      "vocab": 1380,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-261019",
+      "en": "Why are some animals black and white?",
+      "zh": "有些动物为什么是黑白的？",
+      "words": 96,
+      "dur": 63,
+      "vocab": 1350,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260305",
       "body": [
-        ["If someone leaves you to your own devices, they stop directing you and let you decide what to do next.", "leave someone to their own devices 指别人不再指挥你，让你自己决定接下来做什么。"],
-        ["It often carries a slightly playful tone, as if the person is trusted to keep busy without close supervision.", "它常带点轻松调侃的语气，像是在说相信你没人盯着也能自己安排好。"],
-        ["You might hear it about children, colleagues or a quiet afternoon with no meetings on the calendar.", "你可能听到它用在孩子、同事，或者一个没有会议的安静下午。"]
+        ["Stripes and patches are not just decoration; for many animals they serve a practical purpose in the wild.", "条纹和色块并不只是装饰；对许多动物来说，它们在野外有实际用途。"],
+        ["Bold patterns can break up an animal's outline, making it harder for a predator to pick out one target from a crowd.", "醒目的花纹能打散动物的轮廓，让捕食者更难从群体里锁定某一个目标。"],
+        ["Other ideas include staying cool, recognising each other, or warning rivals, which shows there is no single answer.", "还有其他说法，比如降温、互相辨认或警告对手——这说明答案并不唯一。"]
       ],
       "tips": [
-        ["Leave someone to their own devices", "任某人自己安排、不打扰"],
-        ["Close supervision", "贴身盯着、严密看管"],
-        ["Playful tone", "带点玩笑的语气"]
+        ["Break up the outline", "打散轮廓"],
+        ["Pick out a target", "锁定目标"],
+        ["Predator", "捕食者、天敌"]
       ]
     },
     {
       "id": "d4",
-      "en": "One word, many jobs: lift",
-      "zh": "lift 不只是电梯",
-      "words": 101,
-      "dur": 67,
-      "vocab": 1420,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/english-in-a-minute/ep-261006",
+      "en": "Dreaming of being a chef?",
+      "zh": "梦想当厨师？先看看真实后厨",
+      "words": 99,
+      "dur": 66,
+      "vocab": 1390,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260219",
       "body": [
-        ["Lift is familiar as a machine that carries people between floors, but everyday English uses it in several other ways too.", "lift 最常见是楼层间载人的电梯，但日常英语里它还有好些别的用法。"],
-        ["It can mean raising something physically, giving someone a ride, or improving a mood that has been low.", "它能表示把东西抬起来、顺路载某人一程，也能表示让低落的心情好起来。"],
-        ["A phrase like lift your spirits is a compact way to say that something made you feel noticeably brighter.", "像 lift your spirits 这样的短语，就是紧凑地说某件事让你明显开心了些。"]
+        ["Cooking shows make the life of a chef look glamorous, but the reality behind the pass is far more demanding.", "烹饪节目让厨师的生活看起来光鲜，但出餐口背后的现实要辛苦得多。"],
+        ["Long hours, high pressure and constant attention to detail are part of the job, even on a quiet day.", "长时间工作、高压和对细节的持续关注都是工作的一部分，哪怕是清闲的一天也是如此。"],
+        ["Yet many cooks say the creative buzz of plating a dish and pleasing a guest makes the hard graft worthwhile.", "不过许多厨师说，摆好一盘菜、取悦客人的那份创作快感，让辛苦都值了。"]
       ],
       "tips": [
-        ["Lift your spirits", "让你振作、心情变好"],
-        ["Give someone a lift", "顺路载某人一程"],
-        ["Raise something", "把某物抬起"]
+        ["The pass", "（餐厅）出餐口"],
+        ["Attention to detail", "对细节的关注"],
+        ["Hard graft", "苦干、辛苦活"]
       ]
     },
     {
       "id": "d5",
-      "en": "Sack something off",
-      "zh": "临时取消计划，英语怎么说更地道",
-      "words": 99,
+      "en": "Why are billionaires building bunkers?",
+      "zh": "富豪为什么热衷建地下掩体？",
+      "words": 100,
       "dur": 66,
-      "vocab": 1360,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-261005",
+      "vocab": 1410,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260129",
       "body": [
-        ["To sack something off is to decide not to do a plan you had already made, usually because you no longer feel like it.", "sack something off 指决定不做原本定好的安排，多半是因为突然不太想去了。"],
-        ["It is casual and a little cheeky, so it sounds natural with friends rather than in a polite message to a client.", "它很随意、带点调皮，跟朋友说自然，用在给客户的客气消息里就不太合适。"],
-        ["Used gently, it can describe a harmless change of mind, like staying in with a hot drink instead of going out.", "语气轻一点时，它也能形容无伤大雅的改主意，比如不出门、在家捧杯热饮。"]
+        ["Some of the world's richest people are spending money on underground bunkers designed to survive a major crisis.", "世界上一些最富有的人正花钱修建地下掩体，为的是在重大危机中活下来。"],
+        ["Supporters see this as sensible planning, a way to protect family and keep control when everything else is uncertain.", "支持者把这看作明智的规划——在一切都不确定时保护家人、掌握主动。"],
+        ["Critics, however, call it a symptom of anxiety, arguing that money cannot buy safety from every risk we face.", "批评者却称这是焦虑的症状，认为金钱买不来面对所有风险的安全。"]
       ],
       "tips": [
-        ["Sack something off", "（口语）临时放弃、不去了"],
-        ["Change of mind", "改主意"],
-        ["Casual and cheeky", "随意又带点调皮"]
+        ["Underground bunker", "地下掩体"],
+        ["Survive a crisis", "在危机中活下来"],
+        ["A symptom of anxiety", "焦虑的表现"]
       ]
     }
   ]
