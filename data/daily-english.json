@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "source": "每日9点·BBC热点选题灵感",
   "articles": [
     {
       "id": "d1",
-      "en": "How do we adapt to the cold?",
-      "zh": "天冷时，身体是怎么适应的？",
-      "words": 98,
-      "dur": 65,
-      "vocab": 1380,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260319",
+      "en": "Try someone's patience",
+      "zh": "考验某人的耐心",
+      "words": 97,
+      "dur": 64,
+      "vocab": 1360,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-261012",
       "body": [
-        ["When the temperature drops, the human body quietly starts to adjust in order to keep its core warm.", "气温下降时，人体会悄悄开始调节，好让核心部位保持温暖。"],
-        ["Blood vessels near the skin narrow, and we may shiver, which is really just muscles moving fast to make extra heat.", "皮肤附近的血管会收缩，我们可能会打哆嗦，那其实只是肌肉快速运动来产生额外的热量。"],
-        ["People also rely on habits such as layering clothes, warm food and shelter, so culture helps us cope as much as biology does.", "人们还会靠多穿几层、吃热食和待在室内等习惯，所以在御寒这件事上，文化和生理一样重要。"]
+        ["Everyone has a limit for how much waiting or noise they can tolerate, and when something keeps testing that limit, we say it tries our patience.", "每个人能忍受的等待或吵闹都有限度，当某件事不断挑战这个限度，我们就说它在考验耐心。"],
+        ["A crying baby, a slow website, or a friend who is always late can all try your patience, even on a calm day.", "哭闹的宝宝、加载很慢的网页、总迟到的朋友，都可能考验你的耐心，哪怕是在平静的一天。"],
+        ["The phrase is usually used when you are annoyed but still holding it together, so it sounds milder than saying you are furious.", "这个说法通常用于你有点烦但还忍得住的时候，所以听起来比直接说‘气炸了’要温和。"]
       ],
       "tips": [
-        ["Adapt to the cold", "适应寒冷"],
-        ["Blood vessel", "血管"],
-        ["Layer up", "多穿几层、叠穿"]
+        ["Try someone's patience", "考验某人的耐心"],
+        ["Tolerate", "忍受、容忍"],
+        ["Hold it together", "忍住情绪、撑住"]
       ]
     },
     {
       "id": "d2",
-      "en": "Is social media dead?",
-      "zh": "社交媒体真的凉了吗？",
-      "words": 101,
-      "dur": 67,
-      "vocab": 1420,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260108",
+      "en": "In a tizzy",
+      "zh": "慌慌张张、手忙脚乱",
+      "words": 95,
+      "dur": 63,
+      "vocab": 1340,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260928",
       "body": [
-        ["Some people argue that social media is losing its shine, as feeds feel repetitive and lively conversations move elsewhere.", "有人认为社交媒体正在失去光彩，因为信息流越来越重复，热闹的讨论也搬去了别处。"],
-        ["Others say it is not dying but changing: smaller, more private groups are replacing the huge public square.", "另一些人则说它并没有消亡，而是在变化：更小、更私密的小群正在取代巨大的公共广场。"],
-        ["AI is part of the story too, since generated posts and images make people question what is real and worth their attention.", "AI也是其中一环——生成的帖子和图片让人怀疑什么是真实的、什么值得关注。"]
+        ["If someone is in a tizzy, they are flustered and rushing around because they feel worried or confused about something.", "如果某人 in a tizzy，就是他因为担心或困惑而慌慌张张、手忙脚乱地团团转。"],
+        ["It often happens before a deadline, during a family emergency, or when plans change at the last minute.", "这种情况常发生在截止日期前、家里有突发状况，或者计划临时变卦的时候。"],
+        ["The word is informal and a little playful, so calling yourself 'in a tizzy' can make a stressful moment sound less serious.", "这个词比较口语、还带点俏皮，所以说自己‘in a tizzy’能让紧张的时刻听起来没那么严重。"]
       ],
       "tips": [
-        ["Lose its shine", "失去光彩、不再吸引人"],
-        ["Public square", "公共广场（比喻公开讨论场）"],
-        ["Worth someone's attention", "值得某人关注"]
+        ["In a tizzy", "慌慌张张、手忙脚乱"],
+        ["Flustered", "慌乱的、手足无措的"],
+        ["At the last minute", "最后一刻、临时"]
       ]
     },
     {
       "id": "d3",
-      "en": "Why are some animals black and white?",
-      "zh": "有些动物为什么是黑白的？",
+      "en": "No notes",
+      "zh": "无可挑剔、没得挑",
       "words": 96,
       "dur": 63,
       "vocab": 1350,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260305",
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260824",
       "body": [
-        ["Stripes and patches are not just decoration; for many animals they serve a practical purpose in the wild.", "条纹和色块并不只是装饰；对许多动物来说，它们在野外有实际用途。"],
-        ["Bold patterns can break up an animal's outline, making it harder for a predator to pick out one target from a crowd.", "醒目的花纹能打散动物的轮廓，让捕食者更难从群体里锁定某一个目标。"],
-        ["Other ideas include staying cool, recognising each other, or warning rivals, which shows there is no single answer.", "还有其他说法，比如降温、互相辨认或警告对手——这说明答案并不唯一。"]
+        ["When a performance or a meal is so good that you cannot think of anything to criticise, you can say 'no notes'.", "当一场表演或一顿饭好到你挑不出任何毛病，就可以说‘no notes’（无可挑剔）。"],
+        ["The phrase became popular online as a short, humorous way of giving perfect praise without adding any suggestions.", "这个说法在网上走红，是用简短幽默的方式给出满分好评，而不附加任何建议。"],
+        ["You might use it for a film, a recipe, or even a friend's outfit, though it sounds casual rather than formal.", "你可以用它夸电影、菜谱，甚至朋友的穿搭，不过它听起来比较随意，不太正式。"]
       ],
       "tips": [
-        ["Break up the outline", "打散轮廓"],
-        ["Pick out a target", "锁定目标"],
-        ["Predator", "捕食者、天敌"]
+        ["No notes", "无可挑剔、没得挑"],
+        ["Criticise", "批评、挑刺"],
+        ["Perfect praise", "满分好评"]
       ]
     },
     {
       "id": "d4",
-      "en": "Dreaming of being a chef?",
-      "zh": "梦想当厨师？先看看真实后厨",
-      "words": 99,
-      "dur": 66,
-      "vocab": 1390,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260219",
+      "en": "Say less",
+      "zh": "收到、懂了、不用多说",
+      "words": 94,
+      "dur": 62,
+      "vocab": 1330,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260817",
       "body": [
-        ["Cooking shows make the life of a chef look glamorous, but the reality behind the pass is far more demanding.", "烹饪节目让厨师的生活看起来光鲜，但出餐口背后的现实要辛苦得多。"],
-        ["Long hours, high pressure and constant attention to detail are part of the job, even on a quiet day.", "长时间工作、高压和对细节的持续关注都是工作的一部分，哪怕是清闲的一天也是如此。"],
-        ["Yet many cooks say the creative buzz of plating a dish and pleasing a guest makes the hard graft worthwhile.", "不过许多厨师说，摆好一盘菜、取悦客人的那份创作快感，让辛苦都值了。"]
+        ["'Say less' is a casual way of telling someone that you understand what they mean and you will do it, without needing more words.", "‘Say less’是一句随意的口语，表示你懂对方的意思、会照做，不用再多说。"],
+        ["If a friend asks whether you want coffee and you reply 'say less', it means 'yes, absolutely, I'm on it'.", "如果朋友问你要不要咖啡，你回‘say less’，意思就是‘当然要，我这就去’。"],
+        ["It can also show confident agreement, so it works well in messages when you want to sound relaxed and enthusiastic.", "它也能表达自信的赞同，所以在聊天里想显得轻松又热情时很好用。"]
       ],
       "tips": [
-        ["The pass", "（餐厅）出餐口"],
-        ["Attention to detail", "对细节的关注"],
-        ["Hard graft", "苦干、辛苦活"]
+        ["Say less", "收到、懂了、不用多说"],
+        ["Casual", "随意的、非正式的"],
+        ["Enthusiastic", "热情的"]
       ]
     },
     {
       "id": "d5",
-      "en": "Why are billionaires building bunkers?",
-      "zh": "富豪为什么热衷建地下掩体？",
-      "words": 100,
-      "dur": 66,
-      "vocab": 1410,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260129",
+      "en": "Side quest",
+      "zh": "支线任务、主业外的小目标",
+      "words": 102,
+      "dur": 67,
+      "vocab": 1400,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260720",
       "body": [
-        ["Some of the world's richest people are spending money on underground bunkers designed to survive a major crisis.", "世界上一些最富有的人正花钱修建地下掩体，为的是在重大危机中活下来。"],
-        ["Supporters see this as sensible planning, a way to protect family and keep control when everything else is uncertain.", "支持者把这看作明智的规划——在一切都不确定时保护家人、掌握主动。"],
-        ["Critics, however, call it a symptom of anxiety, arguing that money cannot buy safety from every risk we face.", "批评者却称这是焦虑的症状，认为金钱买不来面对所有风险的安全。"]
+        ["In a game, a side quest is an extra task you can choose to do outside the main story, and the phrase now describes optional little goals in real life.", "在游戏里，side quest 是主线之外你可以选择去做的额外任务；现在这个词也用来形容生活中可选的那些小目标。"],
+        ["Learning to bake a cake or starting a small hobby alongside your main work could be called a side quest.", "在主业之外学做蛋糕、培养一个小爱好，都可以叫 side quest。"],
+        ["It suggests something fun and low-pressure, so calling a project a side quest takes away the feeling that you must be perfect at it.", "这个词带着有趣、没压力的感觉，所以把一个项目叫作 side quest，能卸掉‘必须做到完美’的包袱。"]
       ],
       "tips": [
-        ["Underground bunker", "地下掩体"],
-        ["Survive a crisis", "在危机中活下来"],
-        ["A symptom of anxiety", "焦虑的表现"]
+        ["Side quest", "支线任务、主业外的小目标"],
+        ["Optional", "可选的"],
+        ["Low-pressure", "没压力的、轻松的"]
       ]
     }
   ]
