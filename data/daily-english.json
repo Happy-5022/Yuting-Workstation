@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "source": "每日9点·BBC热点选题灵感",
   "articles": [
     {
       "id": "d1",
-      "en": "Try someone's patience",
-      "zh": "考验某人的耐心",
-      "words": 97,
-      "dur": 64,
-      "vocab": 1360,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-261012",
+      "en": "The future of Vietnam's coffee",
+      "zh": "越南咖啡的未来",
+      "words": 70,
+      "dur": 35,
+      "vocab": 1450,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261210",
       "body": [
-        ["Everyone has a limit for how much waiting or noise they can tolerate, and when something keeps testing that limit, we say it tries our patience.", "每个人能忍受的等待或吵闹都有限度，当某件事不断挑战这个限度，我们就说它在考验耐心。"],
-        ["A crying baby, a slow website, or a friend who is always late can all try your patience, even on a calm day.", "哭闹的宝宝、加载很慢的网页、总迟到的朋友，都可能考验你的耐心，哪怕是在平静的一天。"],
-        ["The phrase is usually used when you are annoyed but still holding it together, so it sounds milder than saying you are furious.", "这个说法通常用于你有点烦但还忍得住的时候，所以听起来比直接说‘气炸了’要温和。"]
+        ["A cup of coffee has a long journey before it reaches your table, and that journey begins with farmers who depend on suitable weather.", "一杯咖啡到达你的餐桌前经历了漫长旅程，而旅程始于依赖适宜天气的种植者。"],
+        ["Vietnam is known for robusta coffee, whose plants are often more heat tolerant than arabica, but growers still face serious risks from rising temperatures and changing rainfall.", "越南以罗布斯塔咖啡闻名，它的植株通常比阿拉比卡咖啡更耐热，但种植者仍面临气温上升和降雨变化带来的严重风险。"],
+        ["Learning how climate conditions affect beans can help coffee lovers understand why prices and flavours may change over time.", "了解气候如何影响咖啡豆，能帮助爱好者理解咖啡的价格和风味为什么可能随时间变化。"]
       ],
       "tips": [
-        ["Try someone's patience", "考验某人的耐心"],
-        ["Tolerate", "忍受、容忍"],
-        ["Hold it together", "忍住情绪、撑住"]
+        ["Robusta", "罗布斯塔咖啡，一种咖啡品种"],
+        ["Heat tolerant", "耐热的"],
+        ["Changing rainfall", "变化的降雨情况"]
       ]
     },
     {
       "id": "d2",
-      "en": "In a tizzy",
-      "zh": "慌慌张张、手忙脚乱",
-      "words": 95,
-      "dur": 63,
-      "vocab": 1340,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260928",
+      "en": "Meanings of 'spring'",
+      "zh": "spring 不只有春天",
+      "words": 63,
+      "dur": 32,
+      "vocab": 1380,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/english-in-a-minute/s5english_in_a_minute/ep-260915",
       "body": [
-        ["If someone is in a tizzy, they are flustered and rushing around because they feel worried or confused about something.", "如果某人 in a tizzy，就是他因为担心或困惑而慌慌张张、手忙脚乱地团团转。"],
-        ["It often happens before a deadline, during a family emergency, or when plans change at the last minute.", "这种情况常发生在截止日期前、家里有突发状况，或者计划临时变卦的时候。"],
-        ["The word is informal and a little playful, so calling yourself 'in a tizzy' can make a stressful moment sound less serious.", "这个词比较口语、还带点俏皮，所以说自己‘in a tizzy’能让紧张的时刻听起来没那么严重。"]
+        ["The word spring can mean the season after winter, but it can also describe a small metal coil that returns to its shape.", "spring 可以表示冬天之后的季节，也可以指能恢复原状的金属小弹簧。"],
+        ["When you spring into action, you begin moving quickly and decisively, usually because a situation needs immediate attention.", "当你 spring into action，意思是迅速果断地行动起来，通常因为情况需要马上处理。"],
+        ["These different meanings share an idea of energy or movement, from new plants growing to a person suddenly getting ready to help.", "这些不同词义都带着能量或运动的意味，从新芽生长，到一个人突然准备出手帮忙。"]
       ],
       "tips": [
-        ["In a tizzy", "慌慌张张、手忙脚乱"],
-        ["Flustered", "慌乱的、手足无措的"],
-        ["At the last minute", "最后一刻、临时"]
+        ["A metal coil", "金属弹簧、金属圈"],
+        ["Spring into action", "迅速行动起来"],
+        ["Return to its shape", "恢复原来的形状"]
       ]
     },
     {
       "id": "d3",
-      "en": "No notes",
-      "zh": "无可挑剔、没得挑",
-      "words": 96,
-      "dur": 63,
-      "vocab": 1350,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260824",
+      "en": "Meanings of 'jam'",
+      "zh": "jam 的果酱和堵车用法",
+      "words": 60,
+      "dur": 30,
+      "vocab": 1390,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/english-in-a-minute/s5english_in_a_minute/ep-260908",
       "body": [
-        ["When a performance or a meal is so good that you cannot think of anything to criticise, you can say 'no notes'.", "当一场表演或一顿饭好到你挑不出任何毛病，就可以说‘no notes’（无可挑剔）。"],
-        ["The phrase became popular online as a short, humorous way of giving perfect praise without adding any suggestions.", "这个说法在网上走红，是用简短幽默的方式给出满分好评，而不附加任何建议。"],
-        ["You might use it for a film, a recipe, or even a friend's outfit, though it sounds casual rather than formal.", "你可以用它夸电影、菜谱，甚至朋友的穿搭，不过它听起来比较随意，不太正式。"]
+        ["Jam can be a sweet fruit spread, but in everyday speech it also describes a situation in which movement or activity becomes blocked.", "jam 可以指甜的果酱，但在日常口语中，它也能形容行动或事情被堵住、无法顺利进行的状态。"],
+        ["A traffic jam stops cars moving freely, while a printer jam means paper is stuck inside the machine.", "traffic jam 是车辆堵在路上，而 printer jam 指纸张卡在打印机里面。"],
+        ["The word also appears in music when players improvise together, showing that its meaning depends strongly on the situation.", "乐手即兴合奏时也会用到这个词，说明它的具体含义很受使用场景影响。"]
       ],
       "tips": [
-        ["No notes", "无可挑剔、没得挑"],
-        ["Criticise", "批评、挑刺"],
-        ["Perfect praise", "满分好评"]
+        ["Fruit spread", "水果酱、果酱"],
+        ["Traffic jam", "交通堵塞"],
+        ["Improvise together", "一起即兴演奏"]
       ]
     },
     {
       "id": "d4",
-      "en": "Say less",
-      "zh": "收到、懂了、不用多说",
-      "words": 94,
-      "dur": 62,
-      "vocab": 1330,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260817",
+      "en": "Meanings of 'note'",
+      "zh": "note 的多种意思",
+      "words": 70,
+      "dur": 35,
+      "vocab": 1400,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/english-in-a-minute/s5english_in_a_minute/ep-260811",
       "body": [
-        ["'Say less' is a casual way of telling someone that you understand what they mean and you will do it, without needing more words.", "‘Say less’是一句随意的口语，表示你懂对方的意思、会照做，不用再多说。"],
-        ["If a friend asks whether you want coffee and you reply 'say less', it means 'yes, absolutely, I'm on it'.", "如果朋友问你要不要咖啡，你回‘say less’，意思就是‘当然要，我这就去’。"],
-        ["It can also show confident agreement, so it works well in messages when you want to sound relaxed and enthusiastic.", "它也能表达自信的赞同，所以在聊天里想显得轻松又热情时很好用。"]
+        ["A note can be a short written message, a single musical sound, or a piece of paper money, depending on where you hear it.", "note 可以是一则简短留言、一个乐音，也可以是一张纸币，具体意思取决于你听到它的场景。"],
+        ["To take note of something is to pay attention to it, while a short note of apology can express regret without a long explanation.", "take note of something 是留意某事；而一张简短的道歉便条，不用长篇解释就能表达歉意。"],
+        ["If you note a detail, you notice or record it, so watching the words around note helps you choose the correct meaning.", "如果你 note 一个细节，就是注意到或记录它，所以观察 note 周围的词能帮你选对意思。"]
       ],
       "tips": [
-        ["Say less", "收到、懂了、不用多说"],
-        ["Casual", "随意的、非正式的"],
-        ["Enthusiastic", "热情的"]
+        ["Take note of", "留意、注意到"],
+        ["Paper money", "纸币"],
+        ["A note of apology", "一张道歉便条"]
       ]
     },
     {
       "id": "d5",
-      "en": "Side quest",
-      "zh": "支线任务、主业外的小目标",
-      "words": 102,
-      "dur": 67,
-      "vocab": 1400,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260720",
+      "en": "Weight loss drugs",
+      "zh": "减重药物",
+      "words": 64,
+      "dur": 32,
+      "vocab": 1470,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260326",
       "body": [
-        ["In a game, a side quest is an extra task you can choose to do outside the main story, and the phrase now describes optional little goals in real life.", "在游戏里，side quest 是主线之外你可以选择去做的额外任务；现在这个词也用来形容生活中可选的那些小目标。"],
-        ["Learning to bake a cake or starting a small hobby alongside your main work could be called a side quest.", "在主业之外学做蛋糕、培养一个小爱好，都可以叫 side quest。"],
-        ["It suggests something fun and low-pressure, so calling a project a side quest takes away the feeling that you must be perfect at it.", "这个词带着有趣、没压力的感觉，所以把一个项目叫作 side quest，能卸掉‘必须做到完美’的包袱。"]
+        ["Some weight loss medicines work by affecting appetite and digestion, which may help certain people eat less or feel full sooner.", "一些减重药物通过影响食欲和消化来发挥作用，可能帮助某些人吃得更少或更早产生饱腹感。"],
+        ["They can cause side effects and may not be suitable for everyone, so using them requires proper medical advice rather than following online trends.", "它们可能带来副作用，也并非适合所有人，因此使用前应获得专业医疗建议，而不是盲目跟随网络潮流。"],
+        ["A balanced diet, enjoyable movement and enough sleep still matter, because medicine alone does not create lasting everyday habits.", "均衡饮食、让人享受的运动和充足睡眠仍然重要，因为单靠药物无法形成持久的日常习惯。"]
       ],
       "tips": [
-        ["Side quest", "支线任务、主业外的小目标"],
-        ["Optional", "可选的"],
-        ["Low-pressure", "没压力的、轻松的"]
+        ["Appetite", "食欲"],
+        ["Side effect", "副作用"],
+        ["Medical advice", "医疗建议"]
       ]
     }
   ]
