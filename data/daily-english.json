@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "source": "每日9点·BBC热点选题灵感",
   "articles": [
     {
       "id": "d1",
-      "en": "Four meanings of 'post'",
-      "zh": "post 不止是'邮寄'",
-      "words": 66,
-      "dur": 33,
+      "en": "'Up there' — when something is among the best",
+      "zh": "up there：跻身顶级的好",
+      "words": 69,
+      "dur": 34,
       "vocab": 1420,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/english-in-a-minute",
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-261214",
       "body": [
-        ["The word post has several everyday meanings that are easy to mix up.", "post 这个词有好几个日常意思，很容易弄混。"],
-        ["You can post a letter at the post office, post a photo online, or work at your post all day.", "你可以在邮局 post a letter（寄信），在网上 post a photo（发照片），或者一整天守在自己的 post（岗位）上。"],
-        ["A post can also be a strong upright pole, such as a lamp post standing beside the road.", "post 还可以指一根结实的竖杆，比如立在路边的 lamp post（路灯柱）。"]
+        ["The expression 'up there' describes something or someone that is among the very best in a particular group.", "短语 up there 用来形容在某类里属于最顶尖的人或事物。"],
+        ["If a singer is 'up there with the greats', it means they are close to the level of the most famous and talented artists.", "说一个歌手 up there with the greats，意思是他接近最出名、最有才华的艺术家的水平。"],
+        ["People often use it with a verb like 'rank' or 'be', and it normally carries a positive, approving tone.", "它常和 rank、be 这类动词搭配，通常带有肯定、赞许的语气。"]
       ],
       "tips": [
-        ["Post a letter", "寄一封信"],
-        ["Post online", "在网上发布"],
-        ["Lamp post", "路灯柱"]
+        ["Up there with", "与……并列顶尖"],
+        ["Among the best", "属于最好的一批"],
+        ["A positive tone", "褒义、赞许的语气"]
       ]
     },
     {
       "id": "d2",
-      "en": "Four meanings of 'burn'",
-      "zh": "burn 不只是'烧'",
-      "words": 68,
-      "dur": 34,
-      "vocab": 1405,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/english-in-a-minute/s5english_in_a_minute/ep-261020",
+      "en": "'Try it on' — more than just testing clothes",
+      "zh": "try it on：不止是试穿",
+      "words": 71,
+      "dur": 35,
+      "vocab": 1410,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260907",
       "body": [
-        ["Burn usually means to be harmed by fire or heat, but it also appears in other situations.", "burn 通常指被火或热烫伤，但它也会出现在别的场景里。"],
-        ["If you burn a song onto a disc, you copy it there; if food burns in the pan, it turns too dark and dry.", "把歌 burn 到光盘上，是指把它拷贝进去；食物在锅里 burn 了，就是烧得又焦又干。"],
-        ["People also say they are burning to do something, which means they are extremely eager to start it.", "人们还会说 burning to do something，意思是特别急着想去做某件事。"]
+        ["The phrasal verb 'try it on' literally means to put on a piece of clothing to see if it fits or looks good.", "短语动词 try it on 字面意思是穿上衣服看看合不合身、好不好看。"],
+        ["But it also has a figurative meaning: to behave in a certain way to see whether you can get away with it.", "但它还有引申义：用某种方式表现，看能不能蒙混过关、占到便宜。"],
+        ["If someone is 'trying it on', they may be pretending or testing your limits in a slightly cheeky way.", "如果有人 trying it on，可能是在假装，或带点厚脸皮地试探你的底线。"]
       ],
       "tips": [
-        ["Burn a disc", "刻录一张光盘"],
-        ["Burn to do something", "急切想做某事"],
-        ["Get burned", "被烫伤；也指吃亏上当"]
+        ["Try something on", "试穿某件衣服"],
+        ["Get away with it", "做了坏事没被追究"],
+        ["Cheeky", "厚脸皮的；顽皮的"]
       ]
     },
     {
       "id": "d3",
-      "en": "Should we pay more for chocolate?",
-      "zh": "我们该为巧克力多付钱吗？",
-      "words": 71,
-      "dur": 35,
-      "vocab": 1460,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260312",
+      "en": "'A non-starter' — an idea that was never going to work",
+      "zh": "non-starter：一开始就注定行不通",
+      "words": 68,
+      "dur": 34,
+      "vocab": 1405,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260831",
       "body": [
-        ["Chocolate lovers may have noticed that a bar costs more and sometimes tastes a little different than before.", "爱吃巧克力的人可能发现，巧克力更贵了，有时味道也和以前有点不一样。"],
-        ["Poor harvests of cacao beans and rising costs can push prices up, which worries both farmers and buyers.", "可可豆歉收和成本上涨会推高价格，让种植者和消费者都感到担忧。"],
-        ["Some people argue that paying a little more helps growers earn a fair living and protects future supplies.", "有人认为，多付一点点钱能帮助种植者过上体面的生活，也保障未来的供应。"]
+        ["A 'non-starter' is an idea, plan or person that has no chance of succeeding from the very beginning.", "non-starter 指从一开始就没有成功希望的想法、计划或人。"],
+        ["The word comes from racing, where a horse that never starts the race is obviously not a real competitor.", "这个词来自赛马：一匹从没上过跑道的马，显然算不上真正的参赛者。"],
+        ["You might say a suggestion is a non-starter when you think it is not even worth discussing.", "当你觉得一个建议根本不值得讨论时，就可以说它是个 non-starter。"]
       ],
       "tips": [
-        ["Cacao beans", "可可豆"],
-        ["Poor harvest", "歉收"],
-        ["A fair price", "公道的价格"]
+        ["A non-starter", "注定失败的点子；没戏的人"],
+        ["From the very beginning", "从一开始就"],
+        ["Not worth discussing", "不值得讨论"]
       ]
     },
     {
       "id": "d4",
-      "en": "Same person, different font",
-      "zh": "同一个人，只是换了'字体'",
-      "words": 65,
-      "dur": 32,
-      "vocab": 1390,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260921",
+      "en": "'One size fits all' — why one solution rarely works for everyone",
+      "zh": "one size fits all：一刀切为什么行不通",
+      "words": 73,
+      "dur": 36,
+      "vocab": 1440,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260727",
       "body": [
-        ["The phrase same person, different font describes two people who look surprisingly alike at first glance.", "same person, different font 形容两个人乍一看长得惊人地像。"],
-        ["It compares people to words on a screen: the letters are identical, only the style looks different.", "它把人比作屏幕上的字：字母完全一样，只是呈现的风格看起来不同。"],
-        ["People often say it jokingly when a photo makes someone seem like a completely different version of themselves.", "当一张照片让某人看起来像换了个版本时，人们常开玩笑地用这句话。"]
+        ["'One size fits all' originally describes clothing made to fit people of every size.", "one size fits all 最初指那种号称适合所有身材的均码衣服。"],
+        ["Today it is used more widely for any single method or rule expected to work for everyone in every situation.", "如今它用得更广，指任何一种被指望在所有场合对所有人通用的方法或规则。"],
+        ["It is often used critically, because in reality one approach rarely suits every person equally well.", "它常带批评意味，因为现实中一种办法很少能同样适合每一个人。"]
       ],
       "tips": [
-        ["At first glance", "乍一看"],
-        ["Identical", "完全相同的"],
-        ["Jokingly", "开玩笑地"]
+        ["One size fits all", "一刀切；均码"],
+        ["A single method", "单一的方法"],
+        ["Used critically", "带批评意味地使用"]
       ]
     },
     {
       "id": "d5",
-      "en": "Sell yourself short",
-      "zh": "别把自己看轻了",
-      "words": 67,
-      "dur": 33,
-      "vocab": 1410,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260622",
+      "en": "'Passing ships' — people whose paths cross but never meet",
+      "zh": "passing ships：擦肩而过的人",
+      "words": 70,
+      "dur": 35,
+      "vocab": 1435,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260713",
       "body": [
-        ["If you sell yourself short, you undervalue your own abilities or achievements.", "sell yourself short 意思是低估了自己的能力或成绩。"],
-        ["It often happens when people compare themselves with others and assume they are simply not good enough.", "当一个人总拿自己和别人比、认定自己不够好时，就容易出现这种情况。"],
-        ["The phrase is a gentle reminder to recognise your worth instead of downplaying everything you have done.", "这个说法温和地提醒我们：要看到自己的价值，而不是把自己做过的一切轻描淡写。"]
+        ["'Passing ships' describes people who briefly come into each other's lives but never form a real connection.", "passing ships 描述那些短暂进入彼此生活、却从未建立真正联系的人。"],
+        ["The image comes from ships that pass in the night, close enough to see but never stopping together.", "这个意象来自夜里擦肩而过的船：看得见，却从不停靠在一起。"],
+        ["It is a gentle, slightly poetic way to talk about friendships that quietly fade as busy adult lives move on.", "它温和又略带诗意地形容那种随着忙碌成年生活而悄悄变淡的友谊。"]
       ],
       "tips": [
-        ["Undervalue", "低估"],
-        ["Assume", "想当然地认为"],
-        ["Downplay", "淡化、轻描淡写"]
+        ["Passing ships", "擦肩而过、无缘深交的人"],
+        ["Form a connection", "建立联系"],
+        ["Fade", "逐渐变淡；消逝"]
       ]
     }
   ]
