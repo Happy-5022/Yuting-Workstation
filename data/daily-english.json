@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-19",
   "source": "每日9点·BBC热点选题灵感",
   "articles": [
     {
       "id": "d1",
-      "en": "'Up there' — when something is among the best",
-      "zh": "up there：跻身顶级的好",
-      "words": 69,
-      "dur": 34,
-      "vocab": 1420,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-261214",
+      "en": "'Flow state' — when you lose track of time",
+      "zh": "flow state：专注到忘记时间的状态",
+      "words": 62,
+      "dur": 31,
+      "vocab": 1430,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260406",
       "body": [
-        ["The expression 'up there' describes something or someone that is among the very best in a particular group.", "短语 up there 用来形容在某类里属于最顶尖的人或事物。"],
-        ["If a singer is 'up there with the greats', it means they are close to the level of the most famous and talented artists.", "说一个歌手 up there with the greats，意思是他接近最出名、最有才华的艺术家的水平。"],
-        ["People often use it with a verb like 'rank' or 'be', and it normally carries a positive, approving tone.", "它常和 rank、be 这类动词搭配，通常带有肯定、赞许的语气。"]
+        ["A 'flow state' is a mental condition in which you become completely absorbed in an activity and lose track of time.", "心流状态是一种精神状态，你会完全投入某件事，连时间都忘了。"],
+        ["People often describe it as being 'in the zone', a place where work feels effortless and everyday distractions quietly fade away.", "人们常把它形容为'进入状态'：做事毫不费力，日常的干扰也悄悄消失了。"],
+        ["It can happen while you are creating, exercising or solving problems, and most people find the experience deeply satisfying.", "它可能在创作、运动或解决问题时发生，多数人觉得这种体验特别满足。"]
       ],
       "tips": [
-        ["Up there with", "与……并列顶尖"],
-        ["Among the best", "属于最好的一批"],
-        ["A positive tone", "褒义、赞许的语气"]
+        ["Flow state", "心流；全神贯注的状态"],
+        ["In the zone", "进入最佳状态"],
+        ["Lose track of time", "忘记时间"]
       ]
     },
     {
       "id": "d2",
-      "en": "'Try it on' — more than just testing clothes",
-      "zh": "try it on：不止是试穿",
-      "words": 71,
-      "dur": 35,
-      "vocab": 1410,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260907",
+      "en": "'Think on your feet' — reacting fast under pressure",
+      "zh": "think on your feet：随机应变、现场反应快",
+      "words": 60,
+      "dur": 30,
+      "vocab": 1425,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260427",
       "body": [
-        ["The phrasal verb 'try it on' literally means to put on a piece of clothing to see if it fits or looks good.", "短语动词 try it on 字面意思是穿上衣服看看合不合身、好不好看。"],
-        ["But it also has a figurative meaning: to behave in a certain way to see whether you can get away with it.", "但它还有引申义：用某种方式表现，看能不能蒙混过关、占到便宜。"],
-        ["If someone is 'trying it on', they may be pretending or testing your limits in a slightly cheeky way.", "如果有人 trying it on，可能是在假装，或带点厚脸皮地试探你的底线。"]
+        ["To 'think on your feet' means to react quickly and cleverly to a situation without any time to prepare.", "think on your feet 指来不及准备，就能又快又机灵地应对眼前的状况。"],
+        ["It is a skill people admire, because it shows you can stay calm and make good decisions under pressure.", "这是大家很佩服的本事，因为它说明你在压力下还能冷静、做出好决定。"],
+        ["Speakers, hosts and negotiators often need it when something unexpected happens and there is no script to follow.", "当意外发生、又没有台词可照着念时，演讲者、主持人和谈判者常常需要它。"]
       ],
       "tips": [
-        ["Try something on", "试穿某件衣服"],
-        ["Get away with it", "做了坏事没被追究"],
-        ["Cheeky", "厚脸皮的；顽皮的"]
+        ["Think on your feet", "随机应变；当场想出对策"],
+        ["Under pressure", "在压力之下"],
+        ["No script to follow", "没有现成台词可照搬"]
       ]
     },
     {
       "id": "d3",
-      "en": "'A non-starter' — an idea that was never going to work",
-      "zh": "non-starter：一开始就注定行不通",
-      "words": 68,
-      "dur": 34,
-      "vocab": 1405,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260831",
+      "en": "'Can't see the wood for the trees' — missing the big picture",
+      "zh": "can't see the wood for the trees：只见树木不见森林",
+      "words": 61,
+      "dur": 30,
+      "vocab": 1420,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260420",
       "body": [
-        ["A 'non-starter' is an idea, plan or person that has no chance of succeeding from the very beginning.", "non-starter 指从一开始就没有成功希望的想法、计划或人。"],
-        ["The word comes from racing, where a horse that never starts the race is obviously not a real competitor.", "这个词来自赛马：一匹从没上过跑道的马，显然算不上真正的参赛者。"],
-        ["You might say a suggestion is a non-starter when you think it is not even worth discussing.", "当你觉得一个建议根本不值得讨论时，就可以说它是个 non-starter。"]
+        ["If you 'can't see the wood for the trees', you focus so closely on small details that you miss the bigger picture.", "can't see the wood for the trees 指太盯着细节，反而看不到全局。"],
+        ["The phrase pictures someone standing among trees and being unable to see the whole forest around them.", "这个说法的画面是：一个人站在树林里，却看不见周围的整片森林。"],
+        ["It is a gentle way to tell someone to step back and look at the overall situation instead of tiny details.", "用它提醒别人退一步、看整体情况而不是纠结小细节，语气很温和。"]
       ],
       "tips": [
-        ["A non-starter", "注定失败的点子；没戏的人"],
-        ["From the very beginning", "从一开始就"],
-        ["Not worth discussing", "不值得讨论"]
+        ["The bigger picture", "全局；大局"],
+        ["Step back", "退一步；跳出来看"],
+        ["Overall situation", "整体情况"]
       ]
     },
     {
       "id": "d4",
-      "en": "'One size fits all' — why one solution rarely works for everyone",
-      "zh": "one size fits all：一刀切为什么行不通",
-      "words": 73,
-      "dur": 36,
-      "vocab": 1440,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260727",
+      "en": "'A hunch' — a feeling you can't quite explain",
+      "zh": "a hunch：说不清缘由的预感",
+      "words": 57,
+      "dur": 29,
+      "vocab": 1415,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260511",
       "body": [
-        ["'One size fits all' originally describes clothing made to fit people of every size.", "one size fits all 最初指那种号称适合所有身材的均码衣服。"],
-        ["Today it is used more widely for any single method or rule expected to work for everyone in every situation.", "如今它用得更广，指任何一种被指望在所有场合对所有人通用的方法或规则。"],
-        ["It is often used critically, because in reality one approach rarely suits every person equally well.", "它常带批评意味，因为现实中一种办法很少能同样适合每一个人。"]
+        ["A 'hunch' is a strong feeling that something is true, even though you cannot explain exactly why.", "a hunch 是一种强烈的预感，觉得事情是真的是，却说不出确切理由。"],
+        ["It is not based on clear evidence, but it often comes from experience or small signs you noticed without realising.", "它不靠确凿证据，往往来自经验，或你没留意就注意到的小信号。"],
+        ["People say they 'have a hunch' when they sense something but cannot yet prove it with facts.", "当你有感觉、但暂时拿事实证明不了时，就可以说 have a hunch。"]
       ],
       "tips": [
-        ["One size fits all", "一刀切；均码"],
-        ["A single method", "单一的方法"],
-        ["Used critically", "带批评意味地使用"]
+        ["Have a hunch", "有预感；隐约觉得"],
+        ["Clear evidence", "明确的证据"],
+        ["Without realising", "在不知不觉中"]
       ]
     },
     {
       "id": "d5",
-      "en": "'Passing ships' — people whose paths cross but never meet",
-      "zh": "passing ships：擦肩而过的人",
-      "words": 70,
-      "dur": 35,
-      "vocab": 1435,
-      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260713",
+      "en": "'Gatekeep' — from guarding a gate to hoarding tips",
+      "zh": "gatekeep：从守门到藏着好东西不分享",
+      "words": 57,
+      "dur": 29,
+      "vocab": 1410,
+      "link": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260525",
       "body": [
-        ["'Passing ships' describes people who briefly come into each other's lives but never form a real connection.", "passing ships 描述那些短暂进入彼此生活、却从未建立真正联系的人。"],
-        ["The image comes from ships that pass in the night, close enough to see but never stopping together.", "这个意象来自夜里擦肩而过的船：看得见，却从不停靠在一起。"],
-        ["It is a gentle, slightly poetic way to talk about friendships that quietly fade as busy adult lives move on.", "它温和又略带诗意地形容那种随着忙碌成年生活而悄悄变淡的友谊。"]
+        ["'Gatekeeping' originally meant controlling access to something, like a person guarding a gate.", "gatekeeping 原本指控制别人能否进入，就像有人守着大门。"],
+        ["Online, it describes someone who keeps useful information to themselves so that others cannot easily join in.", "在网络上，它形容有人把有用信息攥在自己手里，让别人不容易参与进来。"],
+        ["When a person shares tips freely, people sometimes praise them for 'not gatekeeping' the knowledge.", "当一个人大方分享经验时，人们有时会夸他'不藏私'、不把知识守着。"]
       ],
       "tips": [
-        ["Passing ships", "擦肩而过、无缘深交的人"],
-        ["Form a connection", "建立联系"],
-        ["Fade", "逐渐变淡；消逝"]
+        ["Gatekeep", "把持；藏着不分享"],
+        ["Keep something to yourself", "把某件事瞒着、不告诉别人"],
+        ["Share tips freely", "大方分享经验"]
       ]
     }
   ]
